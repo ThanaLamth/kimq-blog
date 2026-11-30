@@ -84,3 +84,64 @@ Số liệu GitHub (sao, ngày cập nhật) phải lấy lại vào ngày đăn
 | Stage 1 | Thống nhất hồ sơ trên 14 nền tảng (tên, logo, mô tả, link, email). Thêm các link mạng xã hội vào footer và `sameAs` trên kimq.tech (đang mở trong tracker). Chuyển `kimq-blog` sang GitHub KimQ-Tech. Đăng tóm tắt 9 bài đã có lên Facebook, Threads, LinkedIn |
 | Stage 2 | Đăng 5 bài tiếng Anh nhóm P1 lên dev.to rồi các bản sao (Hashnode, HackerNoon, Medium, Plain English). Làm carousel/video cho bài P2, P3, P4. Bắt đầu bản tin Substack |
 | Stage 3 | Kỹ sư viết bài riêng cho DZone. Ra mắt sản phẩm trên Product Hunt khi có bản tiếng Anh. Khi kimq.tech có `/kien-thuc` và `/en/`: đổi canonical tất cả bản sao về kimq.tech, thay bản đầy đủ trên GitHub bằng tóm tắt + link |
+
+## 7. Nền tảng tiếng Việt
+
+Dành cho 21 bài tiếng Việt về công cụ AI (các nền tảng ở mục 2 chỉ nhận bài tiếng Anh). Tình trạng kiểm tra ngày 30/11/2026.
+
+### 7.1. Giống dev.to / Hashnode / Medium: đăng blog kỹ thuật
+
+| Nền tảng | Tình trạng | Hợp với bài |
+|---|---|---|
+| [Viblo](https://viblo.asia) | Đang chạy, có bài mới. Mỗi năm có sự kiện viết bài Mayfest | Prompt AI, các model Claude, AI agency, bài mã nguồn mở. **Ưu tiên số 1**, tạo trang tổ chức "KimQ Tech" |
+| [Dạy Nhau Học](https://daynhauhoc.com) | Diễn đàn lập trình, có bài mới ngày 29/11/2026 | Prompt AI, Claude, học AI |
+| [CodeLearn – Chia sẻ](https://codelearn.io/sharing) | Trang vẫn mở, chưa kiểm tra được bài mới nhất | Học AI, prompt |
+| [F8 Blog](https://f8.edu.vn/blog) | Trang vẫn mở, cần đăng nhập để xem có cho người dùng viết bài không | Học AI, AI giải bài tập |
+| [Spiderum](https://spiderum.com) | Giống Medium cho nội dung đại chúng, đang bảo trì | Học AI, check đạo văn AI, khi trang mở lại |
+
+### 7.2. Giống HackerNoon / DZone: cộng đồng công nghệ đông người đọc
+
+| Nền tảng | Hợp với bài |
+|---|---|
+| [Tinh tế](https://tinhte.vn) | Công cụ AI: tạo ảnh, video từ ảnh, Kling, Vidu, làm nét ảnh |
+| [VnReview](https://vnreview.vn) | Đánh giá, so sánh công cụ: giọng đọc AI, tạo nhạc, làm slide |
+| [VOZ](https://voz.vn) | Thảo luận về AI. Đăng kiểu chia sẻ, không quảng cáo lộ liễu |
+| [Kênh Sinh Viên](https://kenhsinhvien.vn) | Gemini cho sinh viên, AI giải bài tập, check đạo văn |
+
+### 7.3. Bài nào đăng nền tảng nào
+
+Cột `nen_tang_tieng_viet` trong [MKT-DANG-BAI.csv](MKT-DANG-BAI.csv). Số bài mỗi nền tảng: Viblo 4, Dạy Nhau Học 3, CodeLearn 2, F8 Blog 2, Spiderum 2, Tinh tế 11, VnReview 5, VOZ 7, Kênh Sinh Viên 4.
+
+| STT | Bài | Nền tảng tiếng Việt |
+|---|---|---|
+| 1 | [Viggle AI là gì](posts/viggle-ai-la-gi.md) | Tinh tế, VOZ |
+| 2 | [Giọng đọc AI tiếng Việt](posts/giong-doc-ai-tieng-viet.md) | VnReview, Tinh tế |
+| 3 | [Tạo nhạc bằng AI](posts/tao-nhac-bang-ai.md) | VnReview, VOZ |
+| 4 | [Làm slide bằng AI](posts/lam-slide-bang-ai.md) | VnReview, Kênh Sinh Viên |
+| 5 | [Higgsfield AI là gì](posts/higgsfield-ai-la-gi.md) | Tinh tế |
+| 6 | [AI agency là gì](posts/ai-agency-la-gi.md) | Viblo |
+| 7 | [Cách tạo video AI từ ảnh miễn phí và trả phí](posts/tao-video-ai-tu-anh.md) | Tinh tế, VOZ |
+| 8 | [Gemini cho sinh viên](posts/gemini-cho-sinh-vien.md) | Kênh Sinh Viên, VOZ |
+| 9 | [Check đạo văn AI](posts/check-dao-van-ai.md) | Kênh Sinh Viên, Spiderum (khi mở lại) |
+| 10 | [Ghép ảnh bằng AI](posts/ghep-anh-bang-ai.md) | Tinh tế |
+| 11 | [Vclip AI là gì](posts/vclip-ai-la-gi.md) | VnReview |
+| 12 | [AI tạo hình ảnh](posts/ai-tao-hinh-anh.md) | Tinh tế, VOZ |
+| 13 | [Học AI bắt đầu từ đâu](posts/hoc-ai-bat-dau-tu-dau.md) | Viblo, Dạy Nhau Học, CodeLearn, F8 Blog, Spiderum (khi mở lại) |
+| 14 | [Tạo logo bằng AI miễn phí](posts/tao-logo-bang-ai.md) | Tinh tế, VnReview |
+| 15 | [Kling AI là gì](posts/kling-ai.md) | Tinh tế, VOZ |
+| 16 | [AI giải bài tập](posts/ai-giai-bai-tap.md) | Kênh Sinh Viên, F8 Blog |
+| 17 | [Làm nét ảnh bằng AI](posts/lam-net-anh-bang-ai.md) | Tinh tế |
+| 18 | [Prompt AI là gì](posts/prompt-ai.md) | Viblo, Dạy Nhau Học, CodeLearn |
+| 19 | [Mở rộng ảnh bằng AI](posts/mo-rong-anh-bang-ai.md) | Tinh tế |
+| 20 | [Vidu AI là gì](posts/vidu-ai.md) | Tinh tế |
+| 21 | [Các model Claude](posts/cac-model-claude.md) | Viblo, Dạy Nhau Học, VOZ |
+
+### 7.4. Quy tắc viết bài cho các nền tảng này
+
+- **Không copy nguyên bài từ GitHub.** Các nền tảng này không cho đặt canonical: viết lại 40–60% (đổi mở bài, ví dụ, góc nhìn), giữ số liệu và lưu ý pháp lý, cuối bài ghi "Bài gốc đầy đủ: <link GitHub>".
+- **Mỗi nền tảng một bản riêng**, không đăng cùng một bản lên 2 nơi.
+- **Viblo, Dạy Nhau Học, CodeLearn, F8:** giọng kỹ thuật, có bước làm cụ thể, ví dụ prompt hoặc code, 800–1.500 chữ. Viblo gắn tag (`AI`, `ChatGPT`, `Claude`, `Prompt Engineering`) và đăng dưới trang tổ chức KimQ Tech.
+- **Tinh tế, VnReview:** dạng trải nghiệm, đánh giá, nhiều ảnh chụp màn hình của KimQ, 500–1.000 chữ, có bảng so sánh giá (ghi ngày kiểm tra).
+- **VOZ, Kênh Sinh Viên:** mở chủ đề dạng hỏi đáp, chia sẻ ngắn 200–400 chữ, link đặt cuối, trả lời bình luận. Đọc luật từng chuyên mục trước khi đăng, không đăng lặp.
+- Ký tên "Đội sản phẩm KimQ", hồ sơ có link kimq.tech và contact@kimq.tech. Ghi link đã đăng vào trường `published_on` của bài gốc (ví dụ `published_on: {viblo: ..., tinhte: ...}`).
+- Đăng sau khi bài đã lên Facebook, Threads ít nhất 1 ngày; mỗi nền tảng tối đa 2–3 bài/tuần.

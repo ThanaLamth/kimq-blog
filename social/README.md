@@ -51,7 +51,7 @@ Substack không đặt được canonical, nên chỉ gửi tóm tắt + link, k
 | LinkedIn | Bài góc nhìn doanh nghiệp | Bình luận đầu | Chỉ dùng cho bài B2B (slide, AI agency, prompt, Claude). |
 | Substack | Bản tin gom bài | Mỗi mục 1 link | 3 bản tin ở mục 2. |
 
-**Không đăng** 21 bài tiếng Việt này lên dev.to, Hashnode, Medium, HackerNoon, DZone, Plain English: các kênh đó dành cho bài tiếng Anh về mã nguồn mở (P1 và C4.7) theo [DISTRIBUTION-PLAN.md](../DISTRIBUTION-PLAN.md). DZone yêu cầu nội dung do người viết. Product Hunt chỉ dùng khi ra mắt sản phẩm.
+**Không đăng** 21 bài tiếng Việt này lên dev.to, Hashnode, Medium, HackerNoon, DZone, Plain English: các kênh đó dành cho bài tiếng Anh về mã nguồn mở (P1 và C4.7) theo [DISTRIBUTION-PLAN.md](../DISTRIBUTION-PLAN.md). Nền tảng tiếng Việt (Viblo, Tinh tế, VnReview, VOZ…) cho từng bài: [DISTRIBUTION-PLAN.md mục 7](../DISTRIBUTION-PLAN.md#7-nền-tảng-tiếng-việt) và cột `nen_tang_tieng_viet` trong CSV. DZone yêu cầu nội dung do người viết. Product Hunt chỉ dùng khi ra mắt sản phẩm.
 
 ## 4. Thứ tự đăng trong ngày đăng
 
