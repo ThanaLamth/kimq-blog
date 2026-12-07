@@ -1100,5 +1100,43 @@
    "waitMs": 8000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "kiem-tra-quy-hoach-dat-tphcm": [
+  {
+   "url": "https://gisxaydung.tphcm.gov.vn/",
+   "after": "## Cách 1: Cổng dữ liệu quy hoạch của Sở Quy hoạch - Kiến trúc",
+   "name": "gis-portal",
+   "alt": "Cổng dữ liệu quy hoạch gisxaydung.tphcm.gov.vn của Sở Quy hoạch - Kiến trúc TP.HCM",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://thongtinquyhoach.hochiminhcity.gov.vn/vi",
+   "after": "## Cách 2: Ứng dụng Thông tin Quy hoạch TP.HCM",
+   "name": "tt-portal",
+   "alt": "Bản đồ Thông tin Quy hoạch Thành phố Hồ Chí Minh",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/",
+   "after": "## Cách 3: Bản đồ Tra Đất của KimQ Tech",
+   "name": "qh-home",
+   "alt": "Trang chủ Tra Đất với hộp thông tin của một ô đất ở Thủ Thiêm",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu",
+   "after": "## So sánh nhanh ba cách",
+   "name": "qh-map-tap",
+   "alt": "Hộp thông tin hiện ra khi chạm vào một ô đất trên bản đồ Tra Đất",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
