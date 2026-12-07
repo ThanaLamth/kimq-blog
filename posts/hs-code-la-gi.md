@@ -128,7 +128,7 @@ Không. Mã HS phân loại hàng hóa. Mã số thuế là mã định danh c�
 Một lô hàng cụ thể chỉ nên thuộc một mã. Nhưng hàng gần giống nhau, khác chất liệu hoặc công dụng, có thể thuộc mã khác nhau, nên cần mô tả hàng chi tiết.
 
 ### Tra mã HS ở đâu?
-Trong Phụ lục I của Thông tư 31/2022/TT-BTC, hoặc qua công cụ của cơ quan hải quan. Bạn cũng có thể hỏi trợ lý trên xnk.kimq.tech rồi đối chiếu lại văn bản.
+Trong Phụ lục I của Thông tư 31/2022/TT-BTC, hoặc qua công cụ của cơ quan hải quan. Bạn cũng có thể hỏi trợ lý trên xnk.kimq.tech rồi đối chiếu lại văn bản. Hướng dẫn từng bước ở bài [tra cứu mã HS](tra-cuu-ma-hs.md).
 
 ### Mã HS có thay đổi theo thời gian không?
 Có. WCO sửa đổi HS theo chu kỳ và Việt Nam ban hành danh mục mới. Hiện có dự thảo thay Thông tư 31/2022/TT-BTC, chưa được thông qua. Biết mã rồi, bạn xem tiếp cách đọc thuế ở bài [biểu thuế xuất nhập khẩu 2026](bieu-thue-xuat-nhap-khau-2026.md).

@@ -1033,5 +1033,43 @@
    "waitMs": 7000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "tra-cuu-ma-hs": [
+  {
+   "url": "https://www.customs.gov.vn/",
+   "after": "## Cách 1: Mục tra cứu trên cổng Hải quan",
+   "name": "customs-home",
+   "alt": "Trang chủ cổng Hải quan Việt Nam với mục Tra cứu Biểu thuế - Mã HS",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://vntr.moit.gov.vn/",
+   "after": "## Cách 2: Cơ sở dữ liệu VNTR của Bộ Công Thương",
+   "name": "vntr-home",
+   "alt": "Trang chủ VNTR với ô tìm kiếm hàng hóa theo mã HS hoặc tên hàng",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://vntr.moit.gov.vn/vi/huong-dan-su-dung",
+   "after": "## So sánh nhanh ba cách",
+   "name": "vntr-guide",
+   "alt": "Trang hướng dẫn sử dụng cơ sở dữ liệu VNTR",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://xnk.kimq.tech/",
+   "after": "## Cách 3: Trợ lý hỏi đáp xnk.kimq.tech",
+   "name": "xnk-tra",
+   "alt": "Trang chủ xnk.kimq.tech giới thiệu trợ lý hỏi mã HS trong nhóm Zalo",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
