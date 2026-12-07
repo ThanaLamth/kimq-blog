@@ -966,5 +966,34 @@
    "waitMs": 5000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "hs-code-la-gi": [
+  {
+   "url": "https://wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+   "after": "## HS code là gì và dùng để làm gì",
+   "name": "wco-hs",
+   "alt": "Trang \"What is the Harmonized System\" của WCO",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://xnk.kimq.tech/",
+   "after": "## Mã HS có mấy số, đọc thế nào",
+   "name": "xnk-home",
+   "alt": "Trang chủ xnk.kimq.tech với ví dụ mã HS 8516.71.00",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2022-tt-btc-37431.htm",
+   "after": "## Cách tìm HS code cho hàng của bạn",
+   "name": "congbao-tt31",
+   "alt": "Thông tư 31/2022/TT-BTC trên Công báo Chính phủ",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
