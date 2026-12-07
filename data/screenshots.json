@@ -1625,5 +1625,92 @@
    "waitMs": 5000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "long-tieng-video-ai-sang-tieng-viet-quy-trinh-5-buoc": [
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Bước 1: lấy video nguồn",
+   "name": "trang-chu",
+   "alt": "Trang chủ Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Bước 2: nhận diện và dịch",
+   "name": "nhan-dien-dich",
+   "alt": "Công đoạn \"Lấy lời thoại và dịch\" của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Bước 3: lồng tiếng và phụ đề",
+   "name": "long-tieng",
+   "alt": "Công đoạn \"Lồng tiếng và làm phụ đề\" của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "cau-mo-dau-video-7-kieu-hook-tieng-viet": [
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Bảy kiểu câu mở đầu",
+   "name": "cau-mo-dau",
+   "alt": "Công đoạn \"Dựng clip giữ chân người xem\" với bảy kiểu câu mở đầu",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Cách đặt hook vào kịch bản",
+   "name": "goi-dang-bai",
+   "alt": "Công đoạn \"Tải về đủ bộ để đăng\" của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Lỗi thường gặp",
+   "name": "nam-cong-doan",
+   "alt": "Năm công đoạn của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "tu-dong-hoa-tai-video-theo-kenh-va-rui-ro-ban-quyen": [
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Cách 1: theo dõi kênh",
+   "name": "tu-dong-hoa",
+   "alt": "Mục \"Để xưởng tự chạy khi bạn ngủ\" của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Rủi ro tài khoản và cookie",
+   "name": "bao-mat",
+   "alt": "Khối \"Tài khoản và video là của riêng bạn\" của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+   "after": "## Câu hỏi thường gặp",
+   "name": "faq",
+   "alt": "Mục Câu hỏi thường gặp của Viral Studio",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
