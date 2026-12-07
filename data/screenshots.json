@@ -1462,5 +1462,81 @@
    "waitMs": 6000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "cach-doc-ket-qua-doanh-nghiep-rui-ro-thue-bhxh": [
+  {
+   "url": "https://tracuuvipham.kimq.tech/huong-dan",
+   "after": "## Bốn bước tra theo trang Hướng dẫn",
+   "name": "huong-dan",
+   "alt": "Trang Hướng dẫn tra cứu của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/huong-dan",
+   "after": "## Đọc từng loại danh sách",
+   "name": "cac-loai-danh-sach",
+   "alt": "Mục \"Các loại danh sách\" trên trang Hướng dẫn của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
+   "after": "## Danh sách nguồn cho biết gì",
+   "name": "nguon",
+   "alt": "Trang Danh sách nguồn của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/doanh-nghiep/0000000000",
+   "after": "## Khi tra ra \"không có kết quả\"",
+   "name": "khong-co-ket-qua",
+   "alt": "Trang kết quả khi tra mã số thuế không tồn tại trên Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "checklist-kiem-tra-nha-cung-cap-truoc-khi-thanh-toan": [
+  {
+   "url": "https://tracuuvipham.kimq.tech/",
+   "after": "## Tám bước kiểm tra",
+   "name": "trang-chu-tra-cuu",
+   "alt": "Ô tra cứu theo tên, mã số thuế hoặc mã đơn vị BHXH trên Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
+   "after": "## Nếu kết quả có tên trong danh sách",
+   "name": "nguon-kiem-lan-cuoi",
+   "alt": "Cột \"Kiểm lần cuối\" trên trang Danh sách nguồn của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/kiem-tra-website",
+   "after": "## Nếu kết quả trống",
+   "name": "kiem-tra-website",
+   "alt": "Công cụ Kiểm tra website theo luật Việt Nam của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/dieu-khoan",
+   "after": "## Nhận định của chúng tôi",
+   "name": "dieu-khoan",
+   "alt": "Trang Điều khoản sử dụng của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
