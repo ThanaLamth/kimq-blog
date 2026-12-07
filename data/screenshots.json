@@ -1299,5 +1299,110 @@
    "waitMs": 9000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "pha-an-game-dieu-tra-tren-dien-thoai": [
+  {
+   "url": "https://game.kimq.tech/",
+   "after": "## Vào game: từ trang chủ đến hồ sơ đầu tiên",
+   "name": "home",
+   "alt": "Trang chủ KimQ Game giới thiệu Phá Án, miễn phí và không cần tài khoản",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Cảnh mở đầu và cuộc gọi giao việc",
+   "name": "intro",
+   "alt": "Cảnh mở đầu của hồ sơ 01 với giờ, địa điểm và nút Cầm máy lên",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Bàn hồ sơ: phiếu giao việc và năm tài liệu",
+   "name": "desk",
+   "alt": "Bàn hồ sơ chặng 1 với phiếu giao việc và hai câu cần làm rõ",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Hỏi người liên quan",
+   "name": "people",
+   "alt": "Danh sách ba người liên quan và số lượt thẩm vấn còn lại",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "cach-choi-pha-an-diem-luot-hoi": [
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Năm bước điều tra theo trang hướng dẫn",
+   "name": "howto",
+   "alt": "Trang Cách chơi của Phá Án với năm bước và bảng điểm",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Lượt thẩm vấn: nên tiêu thế nào",
+   "name": "chat",
+   "alt": "Màn hỏi nhân vật với bốn câu gợi ý, ô nhập và số lượt còn lại",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Phiếu kết luận và gợi ý",
+   "name": "form",
+   "alt": "Phiếu kết luận chặng 1 với hai câu trắc nghiệm và nút nộp kết luận",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/#levels",
+   "after": "## Tủ hồ sơ và thứ tự chơi",
+   "name": "tu-ho-so",
+   "alt": "Tủ hồ sơ với hồ sơ 01 mở và hồ sơ 02, 03 bị niêm phong",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "choi-pha-an-cung-nhom-ban": [
+  {
+   "url": "https://game.kimq.tech/pha-an/",
+   "after": "## Bước 1: Vào trang Lập nhóm điều tra",
+   "name": "vao-nhom",
+   "alt": "Trang Phá Án với nút Nhận vụ đầu tiên và liên kết Lập nhóm điều tra",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/group/",
+   "after": "## Bước 2: Tạo phòng",
+   "name": "tao-phong",
+   "alt": "Trang tạo phòng điều tra với ô nhập tên và danh sách hồ sơ",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://game.kimq.tech/pha-an/group/",
+   "after": "## Bước 3: Gửi mã phòng hoặc link mời",
+   "name": "phong-cho",
+   "alt": "Phòng chờ với mã phòng, link mời và danh sách thành viên",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
