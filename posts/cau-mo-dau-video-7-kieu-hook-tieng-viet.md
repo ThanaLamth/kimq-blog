@@ -13,14 +13,13 @@ dataDate: 2026-12-07
 lastReviewed: 2026-12-07
 aiAssisted: true
 sources:
-  - https://viral-studio-production-7777e6ca.up.railway.app/
   - https://support.google.com/youtube/answer/1311392?hl=vi
   - https://thuvienphapluat.vn/van-ban/So-huu-tri-tue/Nghi-dinh-17-2023-ND-CP-huong-dan-Luat-So-huu-tri-tue-ve-quyen-tac-gia-quyen-lien-quan-565147.aspx
 status: ready
 cluster: "Công cụ AI: câu mở đầu video"
 ---
 
-> Bài viết của [KimQ Tech](https://kimq.tech). Công cụ nhắc đến trong bài: [Viral Studio](https://viral-studio-production-7777e6ca.up.railway.app/), sản phẩm của KimQ Tech.
+> Bài viết của [KimQ Tech](https://kimq.tech). Công cụ nhắc đến trong bài: Viral Studio, sản phẩm của KimQ Tech (chưa mở công khai trên tên miền riêng).
 
 # Câu mở đầu video: 7 kiểu hook tiếng Việt để giữ người xem trong 3 giây đầu
 
@@ -64,7 +63,7 @@ Chúng tôi đọc mục "Dựng clip giữ chân người xem" trên trang ch�
 
 ![Công đoạn "Dựng clip giữ chân người xem" với bảy kiểu câu mở đầu](../images/cau-mo-dau-video-7-kieu-hook-tieng-viet/cau-mo-dau.webp)
 
-*Ảnh chụp màn hình: Công đoạn "Dựng clip giữ chân người xem" với bảy kiểu câu mở đầu. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Công đoạn "Dựng clip giữ chân người xem" với bảy kiểu câu mở đầu. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 Ví dụ duy nhất của trang là câu kiểu tò mò về món phở. Các ví dụ trong bảng trên do chúng tôi tự viết, và phần số liệu chỉ nên dùng khi bạn có nguồn thật.
 
@@ -74,7 +73,7 @@ Theo trang, bạn chọn khuôn câu, sửa cho hợp nội dung rồi đặt v�
 
 ![Công đoạn "Tải về đủ bộ để đăng" của Viral Studio](../images/cau-mo-dau-video-7-kieu-hook-tieng-viet/goi-dang-bai.webp)
 
-*Ảnh chụp màn hình: Công đoạn "Tải về đủ bộ để đăng" của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Công đoạn "Tải về đủ bộ để đăng" của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Lỗi thường gặp
 
@@ -87,7 +86,7 @@ Theo trang, bạn chọn khuôn câu, sửa cho hợp nội dung rồi đặt v�
 
 ![Năm công đoạn của Viral Studio](../images/cau-mo-dau-video-7-kieu-hook-tieng-viet/nam-cong-doan.webp)
 
-*Ảnh chụp màn hình: Năm công đoạn của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Năm công đoạn của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Nhận định của chúng tôi
 
@@ -125,7 +124,7 @@ Không. Hook chỉ là một phần, nội dung phía sau mới giữ người x
 
 ## Về KimQ Tech
 
-[KimQ Tech](https://kimq.tech) xây giải pháp AI và tự động hoá vận hành cho doanh nghiệp Việt. [Viral Studio](https://viral-studio-production-7777e6ca.up.railway.app/) là sản phẩm của KimQ Tech. Cần tư vấn? [Liên hệ KimQ Tech](https://kimq.tech/lien-he) hoặc email contact@kimq.tech.
+[KimQ Tech](https://kimq.tech) xây giải pháp AI và tự động hoá vận hành cho doanh nghiệp Việt. Viral Studio là sản phẩm của KimQ Tech. Cần tư vấn? [Liên hệ KimQ Tech](https://kimq.tech/lien-he) hoặc email contact@kimq.tech.
 
 ---
 

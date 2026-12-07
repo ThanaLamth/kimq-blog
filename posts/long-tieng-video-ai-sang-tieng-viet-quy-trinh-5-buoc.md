@@ -13,14 +13,13 @@ dataDate: 2026-12-07
 lastReviewed: 2026-12-07
 aiAssisted: true
 sources:
-  - https://viral-studio-production-7777e6ca.up.railway.app/
   - https://support.google.com/youtube/answer/1311392?hl=vi
   - https://thuvienphapluat.vn/van-ban/So-huu-tri-tue/Nghi-dinh-17-2023-ND-CP-huong-dan-Luat-So-huu-tri-tue-ve-quyen-tac-gia-quyen-lien-quan-565147.aspx
 status: ready
 cluster: "Công cụ AI: lồng tiếng video"
 ---
 
-> Bài viết của [KimQ Tech](https://kimq.tech). Công cụ nhắc đến trong bài: [Viral Studio](https://viral-studio-production-7777e6ca.up.railway.app/), sản phẩm của KimQ Tech.
+> Bài viết của [KimQ Tech](https://kimq.tech). Công cụ nhắc đến trong bài: Viral Studio, sản phẩm của KimQ Tech (chưa mở công khai trên tên miền riêng).
 
 # Lồng tiếng video bằng AI sang tiếng Việt: quy trình 5 bước từ nguồn đến file đăng
 
@@ -57,7 +56,7 @@ Theo trang, bạn gõ từ khóa hoặc dán link, chọn nền tảng rồi l�
 
 ![Trang chủ Viral Studio](../images/long-tieng-video-ai-sang-tieng-viet-quy-trinh-5-buoc/trang-chu.webp)
 
-*Ảnh chụp màn hình: Trang chủ Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Trang chủ Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Bước 2: nhận diện và dịch
 
@@ -65,7 +64,7 @@ Nút "Nhận diện & dịch" để máy nghe lời nói và dịch sang ngôn n
 
 ![Công đoạn "Lấy lời thoại và dịch" của Viral Studio](../images/long-tieng-video-ai-sang-tieng-viet-quy-trinh-5-buoc/nhan-dien-dich.webp)
 
-*Ảnh chụp màn hình: Công đoạn "Lấy lời thoại và dịch" của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Công đoạn "Lấy lời thoại và dịch" của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Bước 3: lồng tiếng và phụ đề
 
@@ -73,7 +72,7 @@ Chọn giọng, nghe thử, chỉnh tốc độ (ví dụ 0,9×) và mức nhạ
 
 ![Công đoạn "Lồng tiếng và làm phụ đề" của Viral Studio](../images/long-tieng-video-ai-sang-tieng-viet-quy-trinh-5-buoc/long-tieng.webp)
 
-*Ảnh chụp màn hình: Công đoạn "Lồng tiếng và làm phụ đề" của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Công đoạn "Lồng tiếng và làm phụ đề" của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Bước 4: dựng clip
 
@@ -132,7 +131,7 @@ Cần có quyền hoặc sự cho phép của chủ sở hữu. Đây là rủi 
 
 ## Về KimQ Tech
 
-[KimQ Tech](https://kimq.tech) xây giải pháp AI và tự động hoá vận hành cho doanh nghiệp Việt. [Viral Studio](https://viral-studio-production-7777e6ca.up.railway.app/) là sản phẩm của KimQ Tech. Cần tư vấn? [Liên hệ KimQ Tech](https://kimq.tech/lien-he) hoặc email contact@kimq.tech.
+[KimQ Tech](https://kimq.tech) xây giải pháp AI và tự động hoá vận hành cho doanh nghiệp Việt. Viral Studio là sản phẩm của KimQ Tech. Cần tư vấn? [Liên hệ KimQ Tech](https://kimq.tech/lien-he) hoặc email contact@kimq.tech.
 
 ---
 

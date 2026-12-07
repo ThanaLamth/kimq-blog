@@ -13,14 +13,13 @@ dataDate: 2026-12-07
 lastReviewed: 2026-12-07
 aiAssisted: true
 sources:
-  - https://viral-studio-production-7777e6ca.up.railway.app/
   - https://support.google.com/youtube/answer/1311392?hl=vi
   - https://thuvienphapluat.vn/van-ban/So-huu-tri-tue/Nghi-dinh-17-2023-ND-CP-huong-dan-Luat-So-huu-tri-tue-ve-quyen-tac-gia-quyen-lien-quan-565147.aspx
 status: ready
 cluster: "Công cụ AI: tự động hóa video"
 ---
 
-> Bài viết của [KimQ Tech](https://kimq.tech). Công cụ nhắc đến trong bài: [Viral Studio](https://viral-studio-production-7777e6ca.up.railway.app/), sản phẩm của KimQ Tech.
+> Bài viết của [KimQ Tech](https://kimq.tech). Công cụ nhắc đến trong bài: Viral Studio, sản phẩm của KimQ Tech (chưa mở công khai trên tên miền riêng).
 
 # Tự động hóa tải video theo kênh và theo từ khóa: 3 cách chạy theo lịch và rủi ro bản quyền
 
@@ -58,7 +57,7 @@ Bạn dán link kênh và chọn chu kỳ kiểm tra từ 15 phút đến 12 gi�
 
 ![Mục "Để xưởng tự chạy khi bạn ngủ" của Viral Studio](../images/tu-dong-hoa-tai-video-theo-kenh-va-rui-ro-ban-quyen/tu-dong-hoa.webp)
 
-*Ảnh chụp màn hình: Mục "Để xưởng tự chạy khi bạn ngủ" của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Mục "Để xưởng tự chạy khi bạn ngủ" của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Cách 2: tải hàng loạt từ kênh
 
@@ -80,7 +79,7 @@ Ngoài ra, nhiều nền tảng có chính sách riêng về nội dung tái s�
 
 ![Khối "Tài khoản và video là của riêng bạn" của Viral Studio](../images/tu-dong-hoa-tai-video-theo-kenh-va-rui-ro-ban-quyen/bao-mat.webp)
 
-*Ảnh chụp màn hình: Khối "Tài khoản và video là của riêng bạn" của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Khối "Tài khoản và video là của riêng bạn" của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 
 ## Cách dùng tự động hóa có trách nhiệm
 
@@ -109,7 +108,7 @@ Ngoài ra, nhiều nền tảng có chính sách riêng về nội dung tái s�
 
 ![Mục Câu hỏi thường gặp của Viral Studio](../images/tu-dong-hoa-tai-video-theo-kenh-va-rui-ro-ban-quyen/faq.webp)
 
-*Ảnh chụp màn hình: Mục Câu hỏi thường gặp của Viral Studio. Nguồn: [viral-studio-production-7777e6ca.up.railway.app](https://viral-studio-production-7777e6ca.up.railway.app/), chụp ngày 07/12/2026.*
+*Ảnh chụp màn hình: Mục Câu hỏi thường gặp của Viral Studio. Nguồn: trang giới thiệu Viral Studio, chụp ngày 07/12/2026.*
 ### Tự động tải video theo kênh có hợp pháp không?
 Tùy việc bạn có quyền với video hay không. Với kênh của bạn thì thường ổn, với kênh người khác cần xin phép.
 
@@ -131,7 +130,7 @@ Theo trang, mỗi thành viên chỉ thấy video, kịch bản và tác vụ c�
 
 ## Về KimQ Tech
 
-[KimQ Tech](https://kimq.tech) xây giải pháp AI và tự động hoá vận hành cho doanh nghiệp Việt. [Viral Studio](https://viral-studio-production-7777e6ca.up.railway.app/) là sản phẩm của KimQ Tech. Cần tư vấn? [Liên hệ KimQ Tech](https://kimq.tech/lien-he) hoặc email contact@kimq.tech.
+[KimQ Tech](https://kimq.tech) xây giải pháp AI và tự động hoá vận hành cho doanh nghiệp Việt. Viral Studio là sản phẩm của KimQ Tech. Cần tư vấn? [Liên hệ KimQ Tech](https://kimq.tech/lien-he) hoặc email contact@kimq.tech.
 
 ---
 
