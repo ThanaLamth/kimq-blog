@@ -1185,5 +1185,119 @@
    "waitMs": 9000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "tim-goi-thau-tren-muasamcong": [
+  {
+   "url": "https://muasamcong.mof.gov.vn/",
+   "after": "## Bước 1: Tìm trên cổng chính thức",
+   "name": "msc-home",
+   "alt": "Trang chủ Hệ thống mạng đấu thầu quốc gia với ô tìm thông tin đấu thầu",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/goi-thau/ib2600629264-00-2026-xl-134-thi-cong-xay-lap",
+   "after": "## Bước 3: Mở trang chi tiết gói thầu",
+   "name": "dt-chitiet",
+   "alt": "Trang chi tiết một gói thầu trên Săn Thầu với giá, hạn đóng thầu và mốc thời gian",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/ho-so-nang-luc",
+   "after": "## Bước 4: Khai hồ sơ năng lực để lọc gói hợp với bạn",
+   "name": "dt-hsnl",
+   "alt": "Trang Hồ sơ năng lực của Săn Thầu với bước khai thông tin doanh nghiệp",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/cam-nang",
+   "after": "## Bước 5: Đọc hồ sơ mời thầu và bảo lãnh trước khi nộp",
+   "name": "dt-camnang",
+   "alt": "Trang Cẩm nang của Săn Thầu với các bài về hồ sơ mời thầu và bảo lãnh dự thầu",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "tim-tai-san-dau-gia": [
+  {
+   "url": "https://dgts.moj.gov.vn/",
+   "after": "## Nơi 1: Cổng Đấu giá tài sản quốc gia",
+   "name": "dgts-home",
+   "alt": "Trang chủ Cổng Đấu giá tài sản quốc gia của Bộ Tư pháp",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/tai-san-dau-gia",
+   "after": "## Nơi 2: Mục Tài sản đấu giá của Săn Thầu",
+   "name": "dt-tsdg",
+   "alt": "Danh sách tài sản đấu giá trên Săn Thầu với giá khởi điểm và số ngày còn lại",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/lua-chon-to-chuc-dau-gia",
+   "after": "## Nơi 3: Lựa chọn tổ chức đấu giá và Kết quả đấu giá",
+   "name": "dt-ltc",
+   "alt": "Mục Lựa chọn tổ chức đấu giá của Săn Thầu với hạn nộp hồ sơ và tổ chức được chọn",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/ket-qua-dau-gia",
+   "after": "## Nơi 3: Lựa chọn tổ chức đấu giá và Kết quả đấu giá",
+   "name": "dt-kqdg",
+   "alt": "Mục Kết quả đấu giá của Săn Thầu với giá trúng so với giá khởi điểm",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "gia-trung-thau-thuoc-y-te": [
+  {
+   "url": "https://dauthau.io/y-te",
+   "after": "## Bước 1: Mở mục Thuốc, thiết bị y tế",
+   "name": "dt-yte",
+   "alt": "Mục Thuốc, thiết bị y tế của Săn Thầu với bảng giá trúng thầu thuốc",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/gia-trung-hang-hoa",
+   "after": "## Bước 3: Dùng tab khác khi cần",
+   "name": "dt-gia",
+   "alt": "Trang Giá trúng hàng hóa của Săn Thầu với ô tìm theo tên hàng",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/nguon-du-lieu",
+   "after": "## Bước 4: Kiểm tra nguồn dữ liệu",
+   "name": "dt-nguon",
+   "alt": "Trang Nguồn dữ liệu của Săn Thầu liệt kê các cổng công khai được tổng hợp",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://dauthau.io/cam-nang",
+   "after": "## Hiểu cách đọc quy định qua Cẩm nang",
+   "name": "dt-camnang",
+   "alt": "Trang Cẩm nang của Săn Thầu",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
