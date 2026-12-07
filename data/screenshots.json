@@ -995,5 +995,43 @@
    "waitMs": 7000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "bieu-thue-xuat-nhap-khau-2026": [
+  {
+   "url": "https://chinhphu.vn/?pageid=27160&docid=208020",
+   "after": "## Biểu thuế xuất nhập khẩu gồm những gì",
+   "name": "nd26",
+   "alt": "Trang Nghị định 26/2023/NĐ-CP trên Cổng thông tin điện tử Chính phủ",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://chinhphu.vn/?pageid=27160&docid=218369",
+   "after": "## Biểu thuế đã được sửa đổi những lần nào",
+   "name": "nd201",
+   "alt": "Trang Nghị định 201/2026/NĐ-CP trên Cổng thông tin điện tử Chính phủ",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://chinhphu.vn/?pageid=27160&docid=214209",
+   "after": "## Thuế GTGT 8% và mốc 31/12/2026",
+   "name": "nq204",
+   "alt": "Trang Nghị quyết 204/2025/QH15 trên Cổng thông tin điện tử Chính phủ",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://xnk.kimq.tech/",
+   "after": "## Ví dụ tra thuế trên xnk.kimq.tech",
+   "name": "xnk-thue",
+   "alt": "Trang chủ xnk.kimq.tech với ví dụ thuế cho mã HS 8516.71.00",
+   "captured": "2026-12-07",
+   "waitMs": 7000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }

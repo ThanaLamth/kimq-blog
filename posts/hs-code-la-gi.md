@@ -131,7 +131,7 @@ Một lô hàng cụ thể chỉ nên thuộc một mã. Nhưng hàng gần gi�
 Trong Phụ lục I của Thông tư 31/2022/TT-BTC, hoặc qua công cụ của cơ quan hải quan. Bạn cũng có thể hỏi trợ lý trên xnk.kimq.tech rồi đối chiếu lại văn bản.
 
 ### Mã HS có thay đổi theo thời gian không?
-Có. WCO sửa đổi HS theo chu kỳ và Việt Nam ban hành danh mục mới. Hiện có dự thảo thay Thông tư 31/2022/TT-BTC, chưa được thông qua.
+Có. WCO sửa đổi HS theo chu kỳ và Việt Nam ban hành danh mục mới. Hiện có dự thảo thay Thông tư 31/2022/TT-BTC, chưa được thông qua. Biết mã rồi, bạn xem tiếp cách đọc thuế ở bài [biểu thuế xuất nhập khẩu 2026](bieu-thue-xuat-nhap-khau-2026.md).
 
 ---
 
