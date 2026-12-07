@@ -1138,5 +1138,52 @@
    "waitMs": 9000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "kiem-tra-doanh-nghiep-doi-tac": [
+  {
+   "url": "https://tracuuhoadon.gdt.gov.vn/dnrrvp.html",
+   "after": "## Nơi 1: Cổng \"Doanh nghiệp rủi ro, vi phạm\" của Tổng cục Thuế",
+   "name": "gdt-rrvp",
+   "alt": "Trang tra cứu doanh nghiệp rủi ro vi phạm của Tổng cục Thuế",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://bocaodientu.dkkd.gov.vn",
+   "after": "## Nơi 2: Bố cáo điện tử trên cổng đăng ký doanh nghiệp quốc gia",
+   "name": "bo-cao-dkkd",
+   "alt": "Trang Bố cáo điện tử của cổng đăng ký doanh nghiệp quốc gia",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/",
+   "after": "## Nơi 3: Soi DN của KimQ Tech",
+   "name": "soidn-home",
+   "alt": "Trang chủ Soi DN với ô tìm theo tên hoặc mã số thuế",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
+   "after": "## Nơi 3: Soi DN của KimQ Tech",
+   "name": "soidn-nguon",
+   "alt": "Trang Danh sách nguồn của Soi DN",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/doanh-nghiep/0000000000",
+   "after": "## Khi không có kết quả thì trang trông thế nào",
+   "name": "soidn-tra-thu",
+   "alt": "Trang kết quả của Soi DN khi tra một mã số thuế không có dữ liệu",
+   "captured": "2026-12-07",
+   "waitMs": 9000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
