@@ -55,7 +55,7 @@ Trang chủ của Cục Hải quan có khung tiện ích bên phải, trong đó
 
 *Ảnh chụp màn hình: Trang chủ cổng Hải quan Việt Nam với mục Tra cứu Biểu thuế - Mã HS. Nguồn: [customs.gov.vn](https://www.customs.gov.vn/), chụp ngày 07/12/2026.*
 
-Ưu điểm là đây là nguồn của chính cơ quan quản lý. Chúng tôi chưa thao tác trên công cụ này nên không mô tả giao diện, các ô nhập hay độ chính xác của kết quả.
+Ưu điểm là đây là nguồn của chính cơ quan quản lý. Chúng tôi chưa thao tác trên công cụ này nên không mô tả giao diện, các ô nhập hay độ chính xác của kết quả. Các mục khác trong khung này, như in bảng kê mã vạch và tra cứu tờ khai, được giải thích ở bài [in mã vạch hải quan](in-ma-vach-hai-quan.md).
 
 ## Cách 2: Cơ sở dữ liệu VNTR của Bộ Công Thương
 

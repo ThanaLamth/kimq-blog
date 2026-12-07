@@ -1071,5 +1071,34 @@
    "waitMs": 8000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "in-ma-vach-hai-quan": [
+  {
+   "url": "https://www.customs.gov.vn/",
+   "after": "## Bước 1: vào đúng trang in",
+   "name": "customs-home",
+   "alt": "Trang chủ cổng Hải quan với mục In bảng kê mã vạch, phương tiện chứa hàng",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://pus.customs.gov.vn/faces/ContainerBarcode",
+   "after": "## Bước 2: điền bốn trường",
+   "name": "pus-barcode",
+   "alt": "Trang In bản kê mã vạch trên pus.customs.gov.vn với bốn trường bắt buộc, để trống",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://www.customs.gov.vn/index.jsp?pageId=136&cid=93",
+   "after": "## Tra cứu thông tin tờ khai hải quan",
+   "name": "customs-tokhai",
+   "alt": "Trang Tra cứu thông tin tờ khai hải quan của Cục Hải quan, để trống",
+   "captured": "2026-12-07",
+   "waitMs": 8000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
