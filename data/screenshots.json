@@ -1538,5 +1538,92 @@
    "waitMs": 5000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "anh-ban-hang-ai-tu-anh-chup-san-pham-bang-dien-thoai": [
+  {
+   "url": "https://studio.kimq.tech/",
+   "after": "## Trang chủ trình bày quy trình thế nào",
+   "name": "trang-chu",
+   "alt": "Trang chủ Xưởng AI với ô nhập mô tả tạo ảnh",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://studio.kimq.tech/",
+   "after": "## Sáu kiểu ảnh bán hàng",
+   "name": "kieu-anh-ban-hang",
+   "alt": "Khối \"Ảnh bán hàng từ ảnh chụp sản phẩm\" trên trang chủ Xưởng AI",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://studio.kimq.tech/tao-anh?mau=anh-tu-sp-nen-tron",
+   "after": "## Xem trang kiểu \"Nền trắng cho sàn\"",
+   "name": "mau-nen-trang",
+   "alt": "Cửa sổ kiểu \"Ảnh sàn TMĐT từ ảnh chụp của bạn\" với mô tả viết sẵn",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "chon-mau-anh-video-ai-cho-ban-hang": [
+  {
+   "url": "https://studio.kimq.tech/mau",
+   "after": "## Bước 1: lọc theo loại và việc cần làm",
+   "name": "trang-mau",
+   "alt": "Trang Mẫu ảnh và video AI của Xưởng AI",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://studio.kimq.tech/mau?loai=video",
+   "after": "## Bước 3: xem mẫu video",
+   "name": "mau-video",
+   "alt": "Danh sách mẫu video trên Xưởng AI",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://studio.kimq.tech/mau/quang-cao-noi-inox-quai-vang-e4f18e",
+   "after": "## Đọc một trang chi tiết mẫu",
+   "name": "chi-tiet-mau",
+   "alt": "Trang chi tiết mẫu \"Quảng cáo nồi inox quai vàng\"",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "checklist-duyet-anh-video-ai-truoc-khi-dang-quang-cao": [
+  {
+   "url": "https://studio.kimq.tech/dieu-khoan",
+   "after": "## Điều khoản Xưởng AI nói gì về nội dung cấm",
+   "name": "dieu-khoan",
+   "alt": "Trang Điều khoản sử dụng của Xưởng AI",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://studio.kimq.tech/dieu-khoan",
+   "after": "## Giới hạn sử dụng cần biết",
+   "name": "dieu-khoan-khong-duoc-dung",
+   "alt": "Mục \"Không được dùng để\" trên trang Điều khoản của Xưởng AI",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://studio.kimq.tech/tao-video",
+   "after": "## Trang Tạo video cho thấy gì",
+   "name": "tao-video",
+   "alt": "Trang Tạo video của Xưởng AI",
+   "captured": "2026-12-07",
+   "waitMs": 5000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
