@@ -1404,5 +1404,63 @@
    "waitMs": 6000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "quy-hoach-ha-noi-da-nang-hai-phong": [
+  {
+   "url": "https://quyhoach.kimq.tech/danh-muc",
+   "after": "## Xem danh mục dữ liệu",
+   "name": "danh-muc",
+   "alt": "Trang Danh mục dữ liệu và văn bản của Tra Đất",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu?t=ha-noi",
+   "after": "## Thử chạm ở Hà Nội",
+   "name": "hn-urban",
+   "alt": "Khung \"Chưa có dữ liệu quy hoạch tại đây\" khi chạm ở khu Cầu Giấy, Hà Nội",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu?t=da-nang",
+   "after": "## Thử chạm ở Đà Nẵng",
+   "name": "dn-urban",
+   "alt": "Kết quả \"Đất cây xanh chuyên đề\" khi chạm ở phường An Khê, Đà Nẵng",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
+ ],
+ "cach-doc-ket-qua-quy-hoach-chuc-nang-dat": [
+  {
+   "url": "https://quyhoach.kimq.tech/huong-dan",
+   "after": "## Bước 1: chức năng đất",
+   "name": "huong-dan",
+   "alt": "Trang Hướng dẫn của Tra Đất",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/",
+   "after": "## Hộp thông tin trên trang chủ",
+   "name": "chamo-ra-gi",
+   "alt": "Phần \"Chạm vào ô đất, ra những gì\" trên trang chủ Tra Đất",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/quy-hoach-phuong/phuong-binh-trung",
+   "after": "## Trang tóm tắt theo phường",
+   "name": "phuong",
+   "alt": "Trang tóm tắt quy hoạch Phường Bình Trưng",
+   "captured": "2026-12-07",
+   "waitMs": 6000,
+   "waitUntil": "domcontentloaded"
+  }
  ]
 }
