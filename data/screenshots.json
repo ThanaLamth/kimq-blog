@@ -1,1999 +1,2089 @@
 {
- "cau-lenh-tao-anh-ghep-anh-gemini": [
-  {
-   "url": "https://gemini.google/overview/image-generation/",
-   "after": "## Cách tạo ảnh trên Gemini",
-   "name": "gemini-tao-anh",
-   "alt": "Trang giới thiệu tính năng tạo và chỉnh ảnh của Gemini",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://deepmind.google/models/synthid/",
-   "after": "## Xoá logo Gemini trên ảnh được không?",
-   "name": "synthid",
-   "alt": "Trang SynthID của Google DeepMind giải thích dấu thuỷ vân ẩn trên ảnh AI",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://gemini.google/vn/students/?hl=vi",
-   "after": "## Gemini cho sinh viên: dùng miễn phí thế nào?",
-   "name": "gemini-sinh-vien",
-   "alt": "Trang ưu đãi Gemini cho sinh viên Việt Nam",
-   "captured": "2026-11-24"
-  }
- ],
- "che-do-ai-google-ai-mode-la-gi": [
-  {
-   "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/",
-   "after": "## Tóm tắt nhanh",
-   "name": "google-blog-ai-mode",
-   "alt": "Bài công bố Chế độ AI trên blog chính thức của Google",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://search.google/ai-in-search/",
-   "after": "## Chế độ AI khác gì AI Overview và Gemini?",
-   "name": "ai-in-search",
-   "alt": "Trang giới thiệu AI trong Google Tìm kiếm",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://developers.google.com/search/docs/appearance/ai-features",
-   "after": "## Doanh nghiệp cần làm gì để xuất hiện trong Chế độ AI?",
-   "name": "search-central-ai-features",
-   "alt": "Tài liệu Google Search Central về tính năng AI và website",
-   "captured": "2026-11-24"
-  }
- ],
- "claude-design-la-gi": [
-  {
-   "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
-   "after": "## Tóm tắt nhanh",
-   "name": "anthropic-claude-design",
-   "alt": "Bài công bố Claude Design của Anthropic Labs",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://claude.com/pricing",
-   "after": "## Hướng dẫn dùng Claude Design từng bước",
-   "name": "claude-pricing",
-   "alt": "Trang giá các gói Claude",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://www.canva.com/",
-   "after": "## Claude Design có thay được Canva hay Figma?",
-   "name": "canva",
-   "alt": "Trang chủ Canva",
-   "captured": "2026-11-24"
-  }
- ],
- "claude-la-gi-so-sanh-cac-goi-claude": [
-  {
-   "url": "https://support.anthropic.com/en/articles/8461763-where-can-i-access-claude-and-which-countries-are-supported",
-   "after": "### Claude có dùng được ở Việt Nam và bằng tiếng Việt không?",
-   "name": "claude-quoc-gia",
-   "alt": "Trang hỗ trợ của Anthropic: Việt Nam nằm trong danh sách quốc gia dùng được Claude",
-   "scrollToText": "Vietnam",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
-   "after": "## Các model Claude hiện có",
-   "name": "claude-models",
-   "alt": "Tài liệu tổng quan các model Claude",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://claude.com/pricing",
-   "after": "## So sánh chi tiết các gói",
-   "name": "claude-pricing",
-   "alt": "Trang giá các gói Claude Free, Pro, Max, Team",
-   "captured": "2026-11-24"
-  }
- ],
- "huong-dan-chon-phan-mem-ma-nguon-mo-cho-doanh-nghiep": [
-  {
-   "url": "https://github.com/n8n-io/n8n",
-   "after": "## Bước 1: Đánh giá một repo GitHub trong 10 phút",
-   "name": "github-repo-n8n",
-   "alt": "Trang repo n8n trên GitHub: số sao, commit gần nhất, giấy phép",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://choosealicense.com/licenses/",
-   "after": "## Bước 2: Đọc giấy phép đúng cách",
-   "name": "choosealicense",
-   "alt": "Bảng so sánh các giấy phép mã nguồn mở phổ biến",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://docs.n8n.io/sustainable-use-license/",
-   "after": "## Bước 4: Tự dựng hay dùng giải pháp có sẵn?",
-   "name": "n8n-license",
-   "alt": "Trang giấy phép Sustainable Use License của n8n",
-   "captured": "2026-11-24"
-  }
- ],
- "huong-dan-dung-cong-cu-ai-pho-bien": [
-  {
-   "url": "https://chatgpt.com/pricing",
-   "after": "## Miễn phí hay trả phí?",
-   "name": "chatgpt-pricing",
-   "alt": "Trang giá các gói ChatGPT",
-   "waitMs": 7000,
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://gemini.google/overview/image-generation/",
-   "after": "## Chọn công cụ AI theo việc",
-   "name": "gemini-tao-anh",
-   "alt": "Trang tính năng tạo ảnh của Gemini",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://openai.com/enterprise-privacy/",
-   "after": "## 7 quy tắc dùng AI an toàn trong công ty",
-   "name": "openai-enterprise-privacy",
-   "alt": "Trang cam kết quyền riêng tư cho doanh nghiệp của OpenAI",
-   "captured": "2026-11-24"
-  }
- ],
- "top-10-framework-ai-agent-ma-nguon-mo": [
-  {
-   "url": "https://github.com/langgenius/dify",
-   "after": "## 1. Dify: xây agent bằng giao diện",
-   "name": "github-dify",
-   "alt": "Repo Dify trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/langchain-ai/langchain",
-   "after": "## 2. LangChain: hệ sinh thái lớn nhất",
-   "name": "github-langchain",
-   "alt": "Repo LangChain trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/crewAIInc/crewAI",
-   "after": "## 3. CrewAI: nhóm agent đóng vai",
-   "name": "github-crewai",
-   "alt": "Repo CrewAI trên GitHub",
-   "captured": "2026-11-24"
-  }
- ],
- "top-7-ai-gateway-ma-nguon-mo": [
-  {
-   "url": "https://github.com/BerriAI/litellm",
-   "after": "## 1. LiteLLM: phổ biến nhất",
-   "name": "github-litellm",
-   "alt": "Repo LiteLLM trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/Portkey-AI/gateway",
-   "after": "## 3. Portkey Gateway: guardrail tích hợp",
-   "name": "github-portkey",
-   "alt": "Repo Portkey Gateway trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/Helicone/helicone",
-   "after": "## 5. Helicone: theo dõi và đo chi phí",
-   "name": "github-helicone",
-   "alt": "Repo Helicone trên GitHub",
-   "captured": "2026-11-24"
-  }
- ],
- "top-7-repo-chay-llm-noi-bo": [
-  {
-   "url": "https://github.com/ollama/ollama",
-   "after": "## 1. Ollama: cách dễ nhất để bắt đầu",
-   "name": "github-ollama",
-   "alt": "Repo Ollama trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/vllm-project/vllm",
-   "after": "## 3. vLLM: phục vụ nhiều người trên GPU",
-   "name": "github-vllm",
-   "alt": "Repo vLLM trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/open-webui/open-webui",
-   "after": "## 6. Open WebUI: giao diện chat cho cả công ty",
-   "name": "github-open-webui",
-   "alt": "Repo Open WebUI trên GitHub",
-   "captured": "2026-11-24"
-  }
- ],
- "top-8-cong-cu-tu-dong-hoa-quy-trinh-ma-nguon-mo": [
-  {
-   "url": "https://github.com/n8n-io/n8n",
-   "after": "## 1. n8n: phổ biến nhất, mạnh về AI",
-   "name": "github-n8n",
-   "alt": "Repo n8n trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/apache/airflow",
-   "after": "## 3. Apache Airflow: lịch chạy dữ liệu",
-   "name": "github-airflow",
-   "alt": "Repo Apache Airflow trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/activepieces/activepieces",
-   "after": "## 5. Activepieces: thay Zapier cho người không chuyên",
-   "name": "github-activepieces",
-   "alt": "Repo Activepieces trên GitHub",
-   "captured": "2026-11-24"
-  }
- ],
- "top-8-phan-mem-erp-ke-toan-ma-nguon-mo": [
-  {
-   "url": "https://github.com/odoo/odoo",
-   "after": "## 1. Odoo: phổ biến nhất, có module Việt Nam",
-   "name": "github-odoo",
-   "alt": "Repo Odoo trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/frappe/erpnext",
-   "after": "## 2. ERPNext: mở hoàn toàn",
-   "name": "github-erpnext",
-   "alt": "Repo ERPNext trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/invoiceninja/invoiceninja",
-   "after": "## 3. Invoice Ninja: báo giá và hoá đơn",
-   "name": "github-invoiceninja",
-   "alt": "Repo Invoice Ninja trên GitHub",
-   "captured": "2026-11-24"
-  }
- ],
- "top-cong-cu-ai-chinh-sua-anh": [
-  {
-   "url": "https://gemini.google/overview/image-generation/",
-   "after": "## 1. Ghép ảnh, sửa ảnh bằng AI: Gemini (Nano Banana)",
-   "name": "gemini-tao-anh",
-   "alt": "Trang tính năng tạo và chỉnh ảnh của Gemini",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/upscayl/upscayl",
-   "after": "## 4. Làm nét ảnh bằng AI: Upscayl và Real-ESRGAN",
-   "name": "github-upscayl",
-   "alt": "Repo Upscayl trên GitHub",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://contentcredentials.org/verify",
-   "after": "## Cách kiểm tra ảnh có phải do AI tạo không (\"check ảnh AI\")",
-   "name": "content-credentials-verify",
-   "alt": "Công cụ kiểm tra Content Credentials của ảnh",
-   "captured": "2026-11-24"
-  }
- ],
- "top-cong-cu-tao-video-ai": [
-  {
-   "url": "https://deepmind.google/models/veo/",
-   "after": "## 1. Google Veo: chân thực, có âm thanh",
-   "name": "deepmind-veo",
-   "alt": "Trang mô hình Veo của Google DeepMind",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://kling.ai/",
-   "after": "## 2. Kling AI: biến ảnh thành video tốt nhất trong tầm giá",
-   "name": "kling-ai",
-   "alt": "Trang chủ Kling AI",
-   "captured": "2026-11-24"
-  },
-  {
-   "url": "https://github.com/Wan-Video/Wan2.2",
-   "after": "## 10. Wan và các mô hình mã nguồn mở",
-   "name": "github-wan",
-   "alt": "Repo Wan 2.2 trên GitHub",
-   "captured": "2026-11-24"
-  }
- ],
- "viggle-ai-la-gi": [
-  {
-   "url": "https://viggle.ai/",
-   "after": "## Tóm tắt nhanh",
-   "name": "viggle-home",
-   "alt": "Trang chủ Viggle AI",
-   "captured": "2026-11-24",
-   "waitMs": 5000
-  },
-  {
-   "url": "https://viggle.ai/meme/app/mix",
-   "after": "## Cách dùng Viggle AI từng bước",
-   "name": "viggle-mix",
-   "alt": "Giao diện Mix của Viggle AI",
-   "captured": "2026-11-24",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viggle.ai/meme/app/mix",
-   "after": "### Bước 1: Đăng nhập tài khoản",
-   "name": "viggle-sign-in",
-   "alt": "Hộp thoại đăng nhập Viggle hiện ra khi bấm chọn mẫu",
-   "captured": "2026-11-24",
-   "waitUntil": "domcontentloaded",
-   "waitMs": 9000,
-   "clickText": "Browse"
-  },
-  {
-   "url": "https://viggle.ai/pricing",
-   "after": "## Bảng giá Viggle AI",
-   "name": "viggle-pricing",
-   "alt": "Bảng so sánh các gói Viggle AI",
-   "captured": "2026-11-24",
-   "waitMs": 5000,
-   "scrollToText": "Monthly credits",
-   "highlight": false
-  },
-  {
-   "url": "https://viggle.ai/meme",
-   "after": "## Thử thật: làm meme chữ tiếng Việt",
-   "name": "viggle-meme-tieng-viet",
-   "alt": "Thử gõ chữ tiếng Việt có dấu vào trình tạo meme của Viggle",
-   "captured": "2026-11-24",
-   "waitUntil": "domcontentloaded",
-   "waitMs": 8000,
-   "fill": {
-    "Top text": "Sếp bảo làm video quảng cáo",
-    "Bottom text": "Tôi: để Viggle lo"
-   }
-  }
- ],
- "giong-doc-ai-tieng-viet": [
-  {
-   "url": "https://vbee.vn/pricing",
-   "after": "## Vbee: nhiều gói nhất cho người làm nội dung",
-   "name": "vbee-pricing",
-   "alt": "Bảng giá các gói Vbee AIVoice",
-   "captured": "2026-11-25",
-   "waitMs": 6000
-  },
-  {
-   "url": "https://docs.fpt.ai/docs/vi/speech/documentation/tts-pricing",
-   "after": "## FPT.AI: gói ký tự trả trước, rõ ràng cho doanh nghiệp",
-   "name": "fptai-tts-pricing",
-   "alt": "Trang bảng giá chuyển văn bản thành giọng nói của FPT.AI",
-   "captured": "2026-11-25",
-   "waitMs": 5000
-  },
-  {
-   "url": "https://viettelai.vn/bang-gia",
-   "after": "## Viettel AI: báo giá theo yêu cầu",
-   "name": "viettelai-bang-gia",
-   "alt": "Trang bảng giá dịch vụ Viettel AI",
-   "captured": "2026-11-25",
-   "waitMs": 6000
-  },
-  {
-   "url": "https://vclip.io/",
-   "after": "## VClip: nhân bản giọng và đọc truyện dài",
-   "name": "vclip-home",
-   "alt": "Trang chủ VClip với công cụ đọc văn bản và nhân bản giọng",
-   "captured": "2026-11-25",
-   "waitMs": 6000
-  }
- ],
- "tao-nhac-bang-ai": [
-  {
-   "url": "https://suno.com/pricing",
-   "after": "## Suno: phổ biến nhất, tạo bài hát có lời",
-   "name": "suno-pricing",
-   "alt": "Bảng giá các gói Suno",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.udio.com/pricing",
-   "after": "## Udio: tạo nhạc tốt nhưng đang không cho tải file",
-   "name": "udio-pricing",
-   "alt": "Bảng giá các gói Udio",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded",
-   "clickText": "Accept all",
-   "clickWaitMs": 1500
-  },
-  {
-   "url": "https://elevenlabs.io/music",
-   "after": "## ElevenMusic: nhạc nền cho video, điều khoản rõ ràng",
-   "name": "elevenlabs-music",
-   "alt": "Trang giới thiệu tạo nhạc của ElevenLabs",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "lam-slide-bang-ai": [
-  {
-   "url": "https://gamma.app/pricing",
-   "after": "## Gamma: nhanh nhất, gói miễn phí xuất được PPTX",
-   "name": "gamma-pricing",
-   "alt": "Bảng giá các gói Gamma",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.canva.com/create/ai-presentations/",
-   "after": "## Canva: hợp người đã quen Canva",
-   "name": "canva-ai-presentations",
-   "alt": "Trang tạo bài thuyết trình bằng AI của Canva",
-   "captured": "2026-11-25",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://support.google.com/docs/answer/17111393",
-   "after": "## Gemini trong Google Slides: tạo slide từ tài liệu trong Drive",
-   "name": "gemini-google-slides",
-   "alt": "Hướng dẫn tạo bài thuyết trình bằng Gemini trong Google Slides",
-   "captured": "2026-11-25",
-   "waitMs": 4000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://support.microsoft.com/en-us/office/create-a-new-presentation-with-copilot-in-powerpoint-3222ee03-f5a4-4d27-8642-9c387ab4854d",
-   "after": "## Copilot trong PowerPoint: cho doanh nghiệp dùng Microsoft 365",
-   "name": "copilot-powerpoint",
-   "alt": "Hướng dẫn tạo bài thuyết trình bằng Copilot trong PowerPoint",
-   "captured": "2026-11-25",
-   "waitMs": 4000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "higgsfield-ai-la-gi": [
-  {
-   "url": "https://higgsfield.ai/",
-   "after": "## Higgsfield AI làm được gì?",
-   "name": "higgsfield-home",
-   "alt": "Trang chủ Higgsfield AI",
-   "captured": "2026-11-25",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include",
-   "after": "## Gói miễn phí Higgsfield có gì?",
-   "name": "higgsfield-free-plan",
-   "alt": "Trang trợ giúp giải thích gói miễn phí của Higgsfield",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://higgsfield.ai/pricing",
-   "after": "## Bảng giá Higgsfield AI",
-   "name": "higgsfield-pricing",
-   "alt": "Bảng giá các gói Higgsfield AI",
-   "captured": "2026-11-25",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded",
-   "scrollToText": "Starter",
-   "highlight": false
-  }
- ],
- "ai-agency-la-gi": [
-  {
-   "url": "https://developers.openai.com/api/docs/guides/your-data",
-   "after": "**Về vận hành**",
-   "name": "openai-your-data",
-   "alt": "Tài liệu của OpenAI về cách xử lý dữ liệu gửi qua API",
-   "captured": "2026-11-25",
-   "waitMs": 4000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://baochinhphu.vn/viet-nam-chinh-thuc-co-luat-tri-tue-nhan-tao-ai-102251210164948585.htm",
-   "after": "## Pháp lý ở Việt Nam cần biết khi làm dự án AI",
-   "name": "luat-tri-tue-nhan-tao",
-   "alt": "Bài Báo Chính phủ đưa tin Quốc hội thông qua Luật Trí tuệ nhân tạo",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://baochinhphu.vn/luat-bao-ve-du-lieu-ca-nhan-chinh-thuc-co-hieu-luc-tu-ngay-mai-1-1-2026-102251231155609721.htm",
-   "after": "## Pháp lý ở Việt Nam cần biết khi làm dự án AI",
-   "name": "luat-bao-ve-du-lieu-ca-nhan",
-   "alt": "Bài Báo Chính phủ về việc Luật Bảo vệ dữ liệu cá nhân có hiệu lực từ 1/1/2026",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tao-video-ai-tu-anh": [
-  {
-   "url": "https://gemini.google/overview/video-generation/",
-   "after": "## Cách tạo video từ ảnh bằng Gemini",
-   "name": "gemini-omni",
-   "alt": "Trang giới thiệu Gemini Omni tạo video từ ảnh",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://kling.ai/app/membership/membership-plan",
-   "after": "## Cách tạo video từ ảnh bằng Kling AI",
-   "name": "kling-pricing",
-   "alt": "Bảng giá các gói Kling AI",
-   "captured": "2026-11-25",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://vidu.com/pricing",
-   "after": "## Cách tạo video từ ảnh bằng Vidu AI",
-   "name": "vidu-pricing",
-   "alt": "Bảng giá các gói Vidu AI",
-   "captured": "2026-11-25",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "gemini-cho-sinh-vien": [
-  {
-   "url": "https://gemini.google/vn/students/?hl=vi",
-   "after": "## Gói Google AI Plus cho sinh viên gồm những gì?",
-   "name": "gemini-students-vn",
-   "alt": "Trang Gemini dành cho sinh viên tại Việt Nam",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://one.google.com/intl/vi_vn/about/",
-   "after": "## Gói AI Plus khác gì AI Pro?",
-   "name": "google-one-vn-gia",
-   "alt": "Bảng giá các gói Google AI trên Google One Việt Nam",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded",
-   "scrollToText": "132k",
-   "highlight": false
-  },
-  {
-   "url": "https://support.google.com/googleone/answer/17422238?hl=vi",
-   "after": "## Cách đăng ký Gemini cho sinh viên từng bước",
-   "name": "google-one-uu-dai-sinh-vien",
-   "alt": "Trang trợ giúp Google One về ưu đãi dành cho sinh viên",
-   "captured": "2026-11-25",
-   "waitMs": 4000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "check-dao-van-ai": [
-  {
-   "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
-   "after": "### Bài học từ OpenAI",
-   "name": "openai-ai-classifier",
-   "alt": "Trang công bố công cụ phân loại văn bản AI của OpenAI, có ghi chú đã ngừng cung cấp",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://guides.turnitin.com/hc/en-us/articles/28477544839821-Turnitin-s-AI-Writing-Detection-FAQs",
-   "after": "## Turnitin: phổ biến ở trường đại học, nhưng chưa phát hiện AI cho tiếng Việt",
-   "name": "turnitin-ai-faq",
-   "alt": "Trang câu hỏi thường gặp về phát hiện văn bản AI của Turnitin",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded",
-   "scrollToText": "What languages are supported?",
-   "highlight": true
-  },
-  {
-   "url": "https://gptzero.me/pricing",
-   "after": "## GPTZero: tự kiểm tra trước khi nộp",
-   "name": "gptzero-pricing",
-   "alt": "Bảng giá các gói GPTZero",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "ghep-anh-bang-ai": [
-  {
-   "url": "https://support.google.com/gemini/answer/14286560?hl=vi",
-   "after": "## Cách 1: Ghép ảnh bằng Gemini",
-   "name": "gemini-edit-images",
-   "alt": "Trang trợ giúp tạo và sửa ảnh trong Gemini",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.canva.com/help/using-magic-grab/",
-   "after": "## Cách 2: Canva Magic Grab, tách vật thể rồi kéo thả",
-   "name": "canva-magic-grab",
-   "alt": "Trang trợ giúp Magic Grab của Canva",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://helpx.adobe.com/photoshop/web/edit-images/retouch/add-objects-with-generative-ai.html",
-   "after": "## Cách 3: Photoshop bản web, Generative Fill",
-   "name": "photoshop-generative-fill",
-   "alt": "Trang trợ giúp thêm vật thể bằng AI trong Photoshop web",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "vclip-ai-la-gi": [
-  {
-   "url": "https://vclip.io/",
-   "after": "## VClip TTS: đọc văn bản thành giọng nói",
-   "name": "vclip-doc-van-ban",
-   "alt": "Trang chủ VClip với công cụ đọc văn bản",
-   "scrollToText": "Từ văn bản đến file âm thanh",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://app.vclip.io/",
-   "after": "## VClip Thuyết minh AI: lồng tiếng Việt cho video",
-   "name": "vclip-thuyet-minh",
-   "alt": "Trang thuyết minh video bằng AI của VClip",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://vclip.io/",
-   "after": "## API cho nhà phát triển",
-   "name": "vclip-api",
-   "alt": "Phần giới thiệu API giọng đọc của VClip",
-   "scrollToText": "Thêm giọng đọc tiếng Việt vào sản phẩm",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "ai-tao-hinh-anh": [
-  {
-   "url": "https://gemini.google/overview/image-generation/",
-   "after": "## Gemini (Nano Banana): miễn phí, gõ tiếng Việt tốt",
-   "name": "gemini-nano-banana",
-   "alt": "Trang giới thiệu tạo ảnh bằng Nano Banana trong Gemini",
-   "scrollToText": "Choose the right model",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer",
-   "after": "## Microsoft Designer: miễn phí, hợp làm thiệp và bài đăng",
-   "name": "microsoft-designer-faq",
-   "alt": "Câu hỏi thường gặp về Microsoft Designer",
-   "scrollToText": "Is Microsoft Designer free",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.krea.ai/pricing",
-   "after": "## Krea AI: nhiều mô hình trong một chỗ",
-   "name": "krea-pricing",
-   "alt": "Bảng giá các gói Krea AI",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "hoc-ai-bat-dau-tu-dau": [
-  {
-   "url": "https://www.binhdanhocvuso.gov.vn/",
-   "after": "### Bình dân học vụ số và Bình dân học AI",
-   "name": "binh-dan-hoc-vu-so",
-   "alt": "Nền tảng Bình dân học vụ số",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://grow.google/intl/vi_vn/ai-essentials/",
-   "after": "### Google AI Essentials",
-   "name": "google-ai-essentials",
-   "alt": "Trang khoá Google AI Essentials bản tiếng Việt",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://developers.google.com/machine-learning/crash-course",
-   "after": "## Cấp 3: Học làm AI (cho người lập trình)",
-   "name": "google-ml-crash-course",
-   "alt": "Trang Machine Learning Crash Course của Google",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tao-logo-bang-ai": [
-  {
-   "url": "https://www.canva.com/create/logos/",
-   "after": "## 2. Canva: mẫu logo và công cụ AI",
-   "name": "canva-logo",
-   "alt": "Trang tạo logo của Canva",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.adobe.com/express/create/logo",
-   "after": "## 3. Adobe Express: logo miễn phí, có phông chữ Adobe",
-   "name": "adobe-express-logo",
-   "alt": "Trang tạo logo miễn phí của Adobe Express",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://looka.com/pricing/",
-   "after": "## 4. Looka: logo kèm cả bộ nhận diện thương hiệu",
-   "name": "looka-pricing",
-   "alt": "Bảng giá Looka",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "kling-ai": [
-  {
-   "url": "https://kling.ai/",
-   "after": "## Kling AI là gì",
-   "name": "kling-home",
-   "alt": "Trang chủ Kling AI",
-   "captured": "2026-11-25",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://kling.ai/app/membership/membership-plan",
-   "after": "## Bảng giá Kling AI và gói miễn phí",
-   "name": "kling-membership",
-   "alt": "Bảng giá các gói thành viên Kling AI",
-   "scrollToText": "Subscription Comparison",
-   "captured": "2026-11-25",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://kling.ai/docs/user-policy",
-   "after": "## Điều khoản cần đọc trước khi tải ảnh lên",
-   "name": "kling-terms",
-   "alt": "Điều khoản dịch vụ Kling AI, mục cấp phép nội dung",
-   "scrollToText": "4.7.1 Subject to legitimate",
-   "captured": "2026-11-25",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "ai-giai-bai-tap": [
-  {
-   "url": "https://aihay.vn/",
-   "after": "## AI Hay: ứng dụng hỏi đáp AI của Việt Nam",
-   "name": "aihay-home",
-   "alt": "Trang chủ AI Hay",
-   "captured": "2026-11-25",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.gauthmath.com/",
-   "after": "## Gauth: chụp đề toán, ra lời giải từng bước",
-   "name": "gauth-home",
-   "alt": "Trang chủ Gauth",
-   "captured": "2026-11-25",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://support.google.com/gemini/answer/16448384?hl=vi",
-   "after": "## Gemini: chế độ Học có hướng dẫn",
-   "name": "gemini-hoc-co-huong-dan",
-   "alt": "Trang trợ giúp công cụ học tập trong Gemini",
-   "captured": "2026-11-25",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "lam-net-anh-bang-ai": [
-  {
-   "url": "https://www.canva.com/help/upscale-image/",
-   "after": "## 1. Canva Upscale: miễn phí, một cú bấm",
-   "name": "canva-upscale",
-   "alt": "Trang trợ giúp tính năng Upscale của Canva",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/enhance-image-quality-with-generative-upscale.html",
-   "after": "## 2. Photoshop Generative Upscale: chọn mô hình, in khổ lớn",
-   "name": "photoshop-generative-upscale",
-   "alt": "Trang trợ giúp Generative Upscale của Photoshop",
-   "scrollToText": "Enhance image quality with Generative Upscale",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://github.com/upscayl/upscayl",
-   "after": "## 4. Upscayl: miễn phí, mã nguồn mở, ảnh không rời máy",
-   "name": "upscayl-github",
-   "alt": "Trang GitHub của Upscayl",
-   "captured": "2026-11-25",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "prompt-ai": [
-  {
-   "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
-   "after": "## Prompt AI là gì?",
-   "name": "gemini-prompting-strategies",
-   "alt": "Trang hướng dẫn chiến lược viết prompt của Gemini API",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
-   "after": "### 7. Sửa dần, đừng mong đúng ngay lần đầu",
-   "name": "claude-prompt-engineering",
-   "alt": "Trang tổng quan prompt engineering của Claude",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-   "after": "## Khác biệt nhỏ giữa ChatGPT, Gemini và Claude",
-   "name": "openai-prompt-best-practices",
-   "alt": "Trang hướng dẫn viết prompt cho ChatGPT của OpenAI",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "mo-rong-anh-bang-ai": [
-  {
-   "url": "https://www.canva.com/help/using-magic-expand/",
-   "after": "## Cách 1: Mở rộng ảnh trên Canva (Magic Expand)",
-   "name": "canva-magic-expand",
-   "alt": "Trang trợ giúp Canva hướng dẫn mở rộng ảnh bằng Magic Expand",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://helpx.adobe.com/photoshop/web/edit-images/retouch/expand-images-with-generative-ai.html",
-   "after": "## Cách 2: Mở rộng ảnh bằng Photoshop (Generative Expand)",
-   "name": "photoshop-web-generative-expand",
-   "alt": "Trang trợ giúp Adobe hướng dẫn mở rộng ảnh bằng Generative Expand trên Photoshop web",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://support.google.com/photos/thread/363127706/easy-edits-with-our-new-editor?hl=en",
-   "after": "## Cách 3: Mở rộng ảnh trong Google Photos (Auto frame)",
-   "name": "google-photos-edit",
-   "alt": "Thông báo trình chỉnh sửa mới của Google Photos, mục Reimagine và Auto frame",
-   "scrollToText": "Reimagine and Auto frame",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "vidu-ai": [
-  {
-   "url": "https://www.vidu.com/",
-   "after": "## Vidu AI là gì? Vidu Studio là gì?",
-   "name": "vidu-home",
-   "alt": "Trang chủ Vidu AI",
-   "captured": "2026-11-25",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.vidu.com/pricing",
-   "after": "## Bảng giá Vidu AI",
-   "name": "vidu-pricing",
-   "alt": "Bảng so sánh các gói Vidu AI",
-   "scrollToText": "Q4 model usage: 540P 2 credits/sec",
-   "captured": "2026-11-25",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded",
-   "highlight": false
-  },
-  {
-   "url": "https://www.vidu.com/terms",
-   "after": "## Điều khoản cần đọc trước khi tải ảnh lên",
-   "name": "vidu-terms",
-   "alt": "Điều khoản sử dụng Vidu, mục nội dung và cấp phép",
-   "scrollToText": "3. Content",
-   "captured": "2026-11-25",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "cac-model-claude": [
-  {
-   "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
-   "after": "## Các họ model Claude là gì?",
-   "name": "claude-models-overview",
-   "alt": "Trang tổng quan các model Claude của Anthropic",
-   "scrollToText": "Latest models",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.anthropic.com/news/redeploying-fable-5",
-   "after": "| Đến 07/07/2026 |",
-   "name": "redeploying-fable-5",
-   "alt": "Bài thông báo mở lại Claude Fable 5 của Anthropic",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "after": "| **Claude 3.5 Sonnet** |",
-   "name": "model-deprecations",
-   "alt": "Trang lịch ngừng hỗ trợ các model Claude",
-   "scrollToText": "Model status",
-   "captured": "2026-11-25",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "hs-code-la-gi": [
-  {
-   "url": "https://wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
-   "after": "## HS code là gì và dùng để làm gì",
-   "name": "wco-hs",
-   "alt": "Trang \"What is the Harmonized System\" của WCO",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://xnk.kimq.tech/",
-   "after": "## Mã HS có mấy số, đọc thế nào",
-   "name": "xnk-home",
-   "alt": "Trang chủ xnk.kimq.tech với ví dụ mã HS 8516.71.00",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2022-tt-btc-37431.htm",
-   "after": "## Cách tìm HS code cho hàng của bạn",
-   "name": "congbao-tt31",
-   "alt": "Thông tư 31/2022/TT-BTC trên Công báo Chính phủ",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "bieu-thue-xuat-nhap-khau-2026": [
-  {
-   "url": "https://chinhphu.vn/?pageid=27160&docid=208020",
-   "after": "## Biểu thuế xuất nhập khẩu gồm những gì",
-   "name": "nd26",
-   "alt": "Trang Nghị định 26/2023/NĐ-CP trên Cổng thông tin điện tử Chính phủ",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://chinhphu.vn/?pageid=27160&docid=218369",
-   "after": "## Biểu thuế đã được sửa đổi những lần nào",
-   "name": "nd201",
-   "alt": "Trang Nghị định 201/2026/NĐ-CP trên Cổng thông tin điện tử Chính phủ",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://chinhphu.vn/?pageid=27160&docid=214209",
-   "after": "## Thuế GTGT 8% và mốc 31/12/2026",
-   "name": "nq204",
-   "alt": "Trang Nghị quyết 204/2025/QH15 trên Cổng thông tin điện tử Chính phủ",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://xnk.kimq.tech/",
-   "after": "## Ví dụ tra thuế trên xnk.kimq.tech",
-   "name": "xnk-thue",
-   "alt": "Trang chủ xnk.kimq.tech với ví dụ thuế cho mã HS 8516.71.00",
-   "captured": "2026-12-07",
-   "waitMs": 7000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tra-cuu-ma-hs": [
-  {
-   "url": "https://www.customs.gov.vn/",
-   "after": "## Cách 1: Mục tra cứu trên cổng Hải quan",
-   "name": "customs-home",
-   "alt": "Trang chủ cổng Hải quan Việt Nam với mục Tra cứu Biểu thuế - Mã HS",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://vntr.moit.gov.vn/",
-   "after": "## Cách 2: Cơ sở dữ liệu VNTR của Bộ Công Thương",
-   "name": "vntr-home",
-   "alt": "Trang chủ VNTR với ô tìm kiếm hàng hóa theo mã HS hoặc tên hàng",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://vntr.moit.gov.vn/vi/huong-dan-su-dung",
-   "after": "## So sánh nhanh ba cách",
-   "name": "vntr-guide",
-   "alt": "Trang hướng dẫn sử dụng cơ sở dữ liệu VNTR",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://xnk.kimq.tech/",
-   "after": "## Cách 3: Trợ lý hỏi đáp xnk.kimq.tech",
-   "name": "xnk-tra",
-   "alt": "Trang chủ xnk.kimq.tech giới thiệu trợ lý hỏi mã HS trong nhóm Zalo",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "in-ma-vach-hai-quan": [
-  {
-   "url": "https://www.customs.gov.vn/",
-   "after": "## Bước 1: vào đúng trang in",
-   "name": "customs-home",
-   "alt": "Trang chủ cổng Hải quan với mục In bảng kê mã vạch, phương tiện chứa hàng",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://pus.customs.gov.vn/faces/ContainerBarcode",
-   "after": "## Bước 2: điền bốn trường",
-   "name": "pus-barcode",
-   "alt": "Trang In bản kê mã vạch trên pus.customs.gov.vn với bốn trường bắt buộc, để trống",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://www.customs.gov.vn/index.jsp?pageId=136&cid=93",
-   "after": "## Tra cứu thông tin tờ khai hải quan",
-   "name": "customs-tokhai",
-   "alt": "Trang Tra cứu thông tin tờ khai hải quan của Cục Hải quan, để trống",
-   "captured": "2026-12-07",
-   "waitMs": 8000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "kiem-tra-quy-hoach-dat-tphcm": [
-  {
-   "url": "https://gisxaydung.tphcm.gov.vn/",
-   "after": "## Cách 1: Cổng dữ liệu quy hoạch của Sở Quy hoạch - Kiến trúc",
-   "name": "gis-portal",
-   "alt": "Cổng dữ liệu quy hoạch gisxaydung.tphcm.gov.vn của Sở Quy hoạch - Kiến trúc TP.HCM",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://thongtinquyhoach.hochiminhcity.gov.vn/vi",
-   "after": "## Cách 2: Ứng dụng Thông tin Quy hoạch TP.HCM",
-   "name": "tt-portal",
-   "alt": "Bản đồ Thông tin Quy hoạch Thành phố Hồ Chí Minh",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/",
-   "after": "## Cách 3: Bản đồ Tra Đất của KimQ Tech",
-   "name": "qh-home",
-   "alt": "Trang chủ Tra Đất với hộp thông tin của một ô đất ở Thủ Thiêm",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu",
-   "after": "## So sánh nhanh ba cách",
-   "name": "qh-map-tap",
-   "alt": "Hộp thông tin hiện ra khi chạm vào một ô đất trên bản đồ Tra Đất",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "kiem-tra-doanh-nghiep-doi-tac": [
-  {
-   "url": "https://tracuuhoadon.gdt.gov.vn/dnrrvp.html",
-   "after": "## Nơi 1: Cổng \"Doanh nghiệp rủi ro, vi phạm\" của Tổng cục Thuế",
-   "name": "gdt-rrvp",
-   "alt": "Trang tra cứu doanh nghiệp rủi ro vi phạm của Tổng cục Thuế",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://bocaodientu.dkkd.gov.vn",
-   "after": "## Nơi 2: Bố cáo điện tử trên cổng đăng ký doanh nghiệp quốc gia",
-   "name": "bo-cao-dkkd",
-   "alt": "Trang Bố cáo điện tử của cổng đăng ký doanh nghiệp quốc gia",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/",
-   "after": "## Nơi 3: Soi DN của KimQ Tech",
-   "name": "soidn-home",
-   "alt": "Trang chủ Soi DN với ô tìm theo tên hoặc mã số thuế",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
-   "after": "## Nơi 3: Soi DN của KimQ Tech",
-   "name": "soidn-nguon",
-   "alt": "Trang Danh sách nguồn của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/doanh-nghiep/0000000000",
-   "after": "## Khi không có kết quả thì trang trông thế nào",
-   "name": "soidn-tra-thu",
-   "alt": "Trang kết quả của Soi DN khi tra một mã số thuế không có dữ liệu",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tim-goi-thau-tren-muasamcong": [
-  {
-   "url": "https://muasamcong.mof.gov.vn/",
-   "after": "## Bước 1: Tìm trên cổng chính thức",
-   "name": "msc-home",
-   "alt": "Trang chủ Hệ thống mạng đấu thầu quốc gia với ô tìm thông tin đấu thầu",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/goi-thau/ib2600629264-00-2026-xl-134-thi-cong-xay-lap",
-   "after": "## Bước 3: Mở trang chi tiết gói thầu",
-   "name": "dt-chitiet",
-   "alt": "Trang chi tiết một gói thầu trên Săn Thầu với giá, hạn đóng thầu và mốc thời gian",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/ho-so-nang-luc",
-   "after": "## Bước 4: Khai hồ sơ năng lực để lọc gói hợp với bạn",
-   "name": "dt-hsnl",
-   "alt": "Trang Hồ sơ năng lực của Săn Thầu với bước khai thông tin doanh nghiệp",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/cam-nang",
-   "after": "## Bước 5: Đọc hồ sơ mời thầu và bảo lãnh trước khi nộp",
-   "name": "dt-camnang",
-   "alt": "Trang Cẩm nang của Săn Thầu với các bài về hồ sơ mời thầu và bảo lãnh dự thầu",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tim-tai-san-dau-gia": [
-  {
-   "url": "https://dgts.moj.gov.vn/",
-   "after": "## Nơi 1: Cổng Đấu giá tài sản quốc gia",
-   "name": "dgts-home",
-   "alt": "Trang chủ Cổng Đấu giá tài sản quốc gia của Bộ Tư pháp",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/tai-san-dau-gia",
-   "after": "## Nơi 2: Mục Tài sản đấu giá của Săn Thầu",
-   "name": "dt-tsdg",
-   "alt": "Danh sách tài sản đấu giá trên Săn Thầu với giá khởi điểm và số ngày còn lại",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/lua-chon-to-chuc-dau-gia",
-   "after": "## Nơi 3: Lựa chọn tổ chức đấu giá và Kết quả đấu giá",
-   "name": "dt-ltc",
-   "alt": "Mục Lựa chọn tổ chức đấu giá của Săn Thầu với hạn nộp hồ sơ và tổ chức được chọn",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/ket-qua-dau-gia",
-   "after": "## Nơi 3: Lựa chọn tổ chức đấu giá và Kết quả đấu giá",
-   "name": "dt-kqdg",
-   "alt": "Mục Kết quả đấu giá của Săn Thầu với giá trúng so với giá khởi điểm",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "gia-trung-thau-thuoc-y-te": [
-  {
-   "url": "https://dauthau.io/y-te",
-   "after": "## Bước 1: Mở mục Thuốc, thiết bị y tế",
-   "name": "dt-yte",
-   "alt": "Mục Thuốc, thiết bị y tế của Săn Thầu với bảng giá trúng thầu thuốc",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/gia-trung-hang-hoa",
-   "after": "## Bước 3: Dùng tab khác khi cần",
-   "name": "dt-gia",
-   "alt": "Trang Giá trúng hàng hóa của Săn Thầu với ô tìm theo tên hàng",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/nguon-du-lieu",
-   "after": "## Bước 4: Kiểm tra nguồn dữ liệu",
-   "name": "dt-nguon",
-   "alt": "Trang Nguồn dữ liệu của Săn Thầu liệt kê các cổng công khai được tổng hợp",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://dauthau.io/cam-nang",
-   "after": "## Hiểu cách đọc quy định qua Cẩm nang",
-   "name": "dt-camnang",
-   "alt": "Trang Cẩm nang của Săn Thầu",
-   "captured": "2026-12-07",
-   "waitMs": 9000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "pha-an-game-dieu-tra-tren-dien-thoai": [
-  {
-   "url": "https://game.kimq.tech/",
-   "after": "## Vào game: từ trang chủ đến hồ sơ đầu tiên",
-   "name": "home",
-   "alt": "Trang chủ KimQ Game giới thiệu Phá Án, miễn phí và không cần tài khoản",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Cảnh mở đầu và cuộc gọi giao việc",
-   "name": "intro",
-   "alt": "Cảnh mở đầu của hồ sơ 01 với giờ, địa điểm và nút Cầm máy lên",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Bàn hồ sơ: phiếu giao việc và năm tài liệu",
-   "name": "desk",
-   "alt": "Bàn hồ sơ chặng 1 với phiếu giao việc và hai câu cần làm rõ",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Hỏi người liên quan",
-   "name": "people",
-   "alt": "Danh sách ba người liên quan và số lượt thẩm vấn còn lại",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "cach-choi-pha-an-diem-luot-hoi": [
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Năm bước điều tra theo trang hướng dẫn",
-   "name": "howto",
-   "alt": "Trang Cách chơi của Phá Án với năm bước và bảng điểm",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Lượt thẩm vấn: nên tiêu thế nào",
-   "name": "chat",
-   "alt": "Màn hỏi nhân vật với bốn câu gợi ý, ô nhập và số lượt còn lại",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Phiếu kết luận và gợi ý",
-   "name": "form",
-   "alt": "Phiếu kết luận chặng 1 với hai câu trắc nghiệm và nút nộp kết luận",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/#levels",
-   "after": "## Tủ hồ sơ và thứ tự chơi",
-   "name": "tu-ho-so",
-   "alt": "Tủ hồ sơ với hồ sơ 01 mở và hồ sơ 02, 03 bị niêm phong",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "choi-pha-an-cung-nhom-ban": [
-  {
-   "url": "https://game.kimq.tech/pha-an/",
-   "after": "## Bước 1: Vào trang Lập nhóm điều tra",
-   "name": "vao-nhom",
-   "alt": "Trang Phá Án với nút Nhận vụ đầu tiên và liên kết Lập nhóm điều tra",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/group/",
-   "after": "## Bước 2: Tạo phòng",
-   "name": "tao-phong",
-   "alt": "Trang tạo phòng điều tra với ô nhập tên và danh sách hồ sơ",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://game.kimq.tech/pha-an/group/",
-   "after": "## Bước 3: Gửi mã phòng hoặc link mời",
-   "name": "phong-cho",
-   "alt": "Phòng chờ với mã phòng, link mời và danh sách thành viên",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "quy-hoach-ha-noi-da-nang-hai-phong": [
-  {
-   "url": "https://quyhoach.kimq.tech/danh-muc",
-   "after": "## Xem danh mục dữ liệu",
-   "name": "danh-muc",
-   "alt": "Trang Danh mục dữ liệu và văn bản của Tra Đất",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu?t=ha-noi",
-   "after": "## Thử chạm ở Hà Nội",
-   "name": "hn-urban",
-   "alt": "Khung \"Chưa có dữ liệu quy hoạch tại đây\" khi chạm ở khu Cầu Giấy, Hà Nội",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu?t=da-nang",
-   "after": "## Thử chạm ở Đà Nẵng",
-   "name": "dn-urban",
-   "alt": "Kết quả \"Đất cây xanh chuyên đề\" khi chạm ở phường An Khê, Đà Nẵng",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "cach-doc-ket-qua-quy-hoach-chuc-nang-dat": [
-  {
-   "url": "https://quyhoach.kimq.tech/huong-dan",
-   "after": "## Bước 1: chức năng đất",
-   "name": "huong-dan",
-   "alt": "Trang Hướng dẫn của Tra Đất",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/",
-   "after": "## Hộp thông tin trên trang chủ",
-   "name": "chamo-ra-gi",
-   "alt": "Phần \"Chạm vào ô đất, ra những gì\" trên trang chủ Tra Đất",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/quy-hoach-phuong/phuong-binh-trung",
-   "after": "## Trang tóm tắt theo phường",
-   "name": "phuong",
-   "alt": "Trang tóm tắt quy hoạch Phường Bình Trưng",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "cach-doc-ket-qua-doanh-nghiep-rui-ro-thue-bhxh": [
-  {
-   "url": "https://tracuuvipham.kimq.tech/huong-dan",
-   "after": "## Bốn bước tra theo trang Hướng dẫn",
-   "name": "huong-dan",
-   "alt": "Trang Hướng dẫn tra cứu của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/huong-dan",
-   "after": "## Đọc từng loại danh sách",
-   "name": "cac-loai-danh-sach",
-   "alt": "Mục \"Các loại danh sách\" trên trang Hướng dẫn của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
-   "after": "## Danh sách nguồn cho biết gì",
-   "name": "nguon",
-   "alt": "Trang Danh sách nguồn của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/doanh-nghiep/0000000000",
-   "after": "## Khi tra ra \"không có kết quả\"",
-   "name": "khong-co-ket-qua",
-   "alt": "Trang kết quả khi tra mã số thuế không tồn tại trên Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "checklist-kiem-tra-nha-cung-cap-truoc-khi-thanh-toan": [
-  {
-   "url": "https://tracuuvipham.kimq.tech/",
-   "after": "## Tám bước kiểm tra",
-   "name": "trang-chu-tra-cuu",
-   "alt": "Ô tra cứu theo tên, mã số thuế hoặc mã đơn vị BHXH trên Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
-   "after": "## Nếu kết quả có tên trong danh sách",
-   "name": "nguon-kiem-lan-cuoi",
-   "alt": "Cột \"Kiểm lần cuối\" trên trang Danh sách nguồn của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/kiem-tra-website",
-   "after": "## Nếu kết quả trống",
-   "name": "kiem-tra-website",
-   "alt": "Công cụ Kiểm tra website theo luật Việt Nam của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/dieu-khoan",
-   "after": "## Nhận định của chúng tôi",
-   "name": "dieu-khoan",
-   "alt": "Trang Điều khoản sử dụng của Soi DN",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "anh-ban-hang-ai-tu-anh-chup-san-pham-bang-dien-thoai": [
-  {
-   "url": "https://studio.kimq.tech/",
-   "after": "## Trang chủ trình bày quy trình thế nào",
-   "name": "trang-chu",
-   "alt": "Trang chủ Xưởng AI với ô nhập mô tả tạo ảnh",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://studio.kimq.tech/",
-   "after": "## Sáu kiểu ảnh bán hàng",
-   "name": "kieu-anh-ban-hang",
-   "alt": "Khối \"Ảnh bán hàng từ ảnh chụp sản phẩm\" trên trang chủ Xưởng AI",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://studio.kimq.tech/tao-anh?mau=anh-tu-sp-nen-tron",
-   "after": "## Xem trang kiểu \"Nền trắng cho sàn\"",
-   "name": "mau-nen-trang",
-   "alt": "Cửa sổ kiểu \"Ảnh sàn TMĐT từ ảnh chụp của bạn\" với mô tả viết sẵn",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "chon-mau-anh-video-ai-cho-ban-hang": [
-  {
-   "url": "https://studio.kimq.tech/mau",
-   "after": "## Bước 1: lọc theo loại và việc cần làm",
-   "name": "trang-mau",
-   "alt": "Trang Mẫu ảnh và video AI của Xưởng AI",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://studio.kimq.tech/mau?loai=video",
-   "after": "## Bước 3: xem mẫu video",
-   "name": "mau-video",
-   "alt": "Danh sách mẫu video trên Xưởng AI",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://studio.kimq.tech/mau/quang-cao-noi-inox-quai-vang-e4f18e",
-   "after": "## Đọc một trang chi tiết mẫu",
-   "name": "chi-tiet-mau",
-   "alt": "Trang chi tiết mẫu \"Quảng cáo nồi inox quai vàng\"",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "checklist-duyet-anh-video-ai-truoc-khi-dang-quang-cao": [
-  {
-   "url": "https://studio.kimq.tech/dieu-khoan",
-   "after": "## Điều khoản Xưởng AI nói gì về nội dung cấm",
-   "name": "dieu-khoan",
-   "alt": "Trang Điều khoản sử dụng của Xưởng AI",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://studio.kimq.tech/dieu-khoan",
-   "after": "## Giới hạn sử dụng cần biết",
-   "name": "dieu-khoan-khong-duoc-dung",
-   "alt": "Mục \"Không được dùng để\" trên trang Điều khoản của Xưởng AI",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://studio.kimq.tech/tao-video",
-   "after": "## Trang Tạo video cho thấy gì",
-   "name": "tao-video",
-   "alt": "Trang Tạo video của Xưởng AI",
-   "captured": "2026-12-07",
-   "waitMs": 5000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "long-tieng-video-ai-sang-tieng-viet-quy-trinh-5-buoc": [
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Bước 1: lấy video nguồn",
-   "name": "trang-chu",
-   "alt": "Trang chủ Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Bước 2: nhận diện và dịch",
-   "name": "nhan-dien-dich",
-   "alt": "Công đoạn \"Lấy lời thoại và dịch\" của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Bước 3: lồng tiếng và phụ đề",
-   "name": "long-tieng",
-   "alt": "Công đoạn \"Lồng tiếng và làm phụ đề\" của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "cau-mo-dau-video-7-kieu-hook-tieng-viet": [
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Bảy kiểu câu mở đầu",
-   "name": "cau-mo-dau",
-   "alt": "Công đoạn \"Dựng clip giữ chân người xem\" với bảy kiểu câu mở đầu",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Cách đặt hook vào kịch bản",
-   "name": "goi-dang-bai",
-   "alt": "Công đoạn \"Tải về đủ bộ để đăng\" của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Lỗi thường gặp",
-   "name": "nam-cong-doan",
-   "alt": "Năm công đoạn của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tu-dong-hoa-tai-video-theo-kenh-va-rui-ro-ban-quyen": [
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Cách 1: theo dõi kênh",
-   "name": "tu-dong-hoa",
-   "alt": "Mục \"Để xưởng tự chạy khi bạn ngủ\" của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Rủi ro tài khoản và cookie",
-   "name": "bao-mat",
-   "alt": "Khối \"Tài khoản và video là của riêng bạn\" của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  },
-  {
-   "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
-   "after": "## Câu hỏi thường gặp",
-   "name": "faq",
-   "alt": "Mục Câu hỏi thường gặp của Viral Studio",
-   "captured": "2026-12-07",
-   "waitMs": 6000,
-   "waitUntil": "domcontentloaded"
-  }
- ],
- "tra-cuu-thong-tin-to-khai-hai-quan": [
-  {
-   "url": "https://www.customs.gov.vn/index.jsp?pageId=136&cid=93",
-   "after": "## Trang tra cứu thông tin tờ khai trên cổng hải quan",
-   "name": "hq-tra-cuu-to-khai",
-   "alt": "Trang Tra cứu thông tin tờ khai hải quan với ba ô số tờ khai, mã doanh nghiệp, số chứng minh thư",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://xnk.kimq.tech/",
-   "after": "## So sánh với trợ lý xnk.kimq.tech",
-   "name": "xnk-home",
-   "alt": "Trang chủ trợ lý tra cứu xuất nhập khẩu xnk.kimq.tech với ví dụ hỏi mã HS và thuế",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://www.customs.gov.vn/",
-   "after": "## Cách chúng tôi chọn nội dung",
-   "name": "hq-trang-chu",
-   "alt": "Trang chủ Cổng thông tin điện tử Hải quan Việt Nam",
-   "captured": "2026-12-17"
-  }
- ],
- "tra-cuu-no-thue-hai-quan": [
-  {
-   "url": "https://www.customs.gov.vn/index.jsp?pageId=140&cid=1198",
-   "after": "## Trang Tra cứu nợ thuế (theo doanh nghiệp)",
-   "name": "hq-no-thue",
-   "alt": "Trang Tra cứu nợ thuế của Tổng cục Hải quan với các nhóm nợ trong hạn, quá hạn và cưỡng chế",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://www.customs.gov.vn/index.jsp?pageId=135&cid=1197",
-   "after": "## Trang Tra cứu nộp thuế (theo tờ khai)",
-   "name": "hq-nop-thue",
-   "alt": "Trang Tra cứu nộp thuế với hai ô số tờ khai và mã doanh nghiệp",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://epayment.customs.gov.vn/epaymentportal/login",
-   "after": "## Các bước tra cứu",
-   "name": "epayment-login",
-   "alt": "Trang đăng nhập cổng Nộp thuế điện tử 24/7 của hải quan",
-   "captured": "2026-12-17"
-  }
- ],
- "cach-tinh-thue-nhap-khau-theo-ma-hs": [
-  {
-   "url": "https://xnk.kimq.tech/ma-hs/84501110",
-   "after": "## Bước 1: Lấy mã HS và mức thuế từ trang tra cứu",
-   "name": "xnk-ma-hs-84501110",
-   "alt": "Trang mã HS 84501110 máy giặt gia dụng với thuế thông thường, ưu đãi và ACFTA",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://xnk.kimq.tech/ma-hs",
-   "after": "## Bước 4: Dùng trợ lý hoặc cổng hải quan",
-   "name": "xnk-ma-hs-list",
-   "alt": "Danh sách 50 mã HS có trang riêng trên xnk.kimq.tech, xếp theo chương",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://kv01.customs.gov.vn/index.jsp?pageId=3244&aid=212106&cid=5278",
-   "after": "## Bước 3: Kiểm tra GTGT và chính sách riêng của mặt hàng",
-   "name": "hq-kv1-vat",
-   "alt": "Bài hướng dẫn kê khai hàng hoá áp dụng thuế GTGT giảm của Hải quan khu vực 1",
-   "captured": "2026-12-17"
-  }
- ],
- "ban-do-quy-hoach-ha-noi-tam-nhin-100-nam": [
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu?t=ha-noi",
-   "after": "Thử tra một điểm trên bản đồ KimQ",
-   "name": "kimq-ha-noi",
-   "alt": "Bản đồ quy hoạch Hà Nội trên quyhoach.kimq.tech sau khi nhập toạ độ Hoàn Kiếm",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://quyhoach.hanoi.gov.vn/",
-   "after": "Kênh chính thức của Hà Nội",
-   "name": "hanoi-quyhoach",
-   "alt": "Cổng quyhoach.hanoi.gov.vn (đang vận hành thử)",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/danh-muc",
-   "after": "Dữ liệu Hà Nội trên bản đồ KimQ",
-   "name": "kimq-danh-muc",
-   "alt": "Trang danh mục dữ liệu quy hoạch trên quyhoach.kimq.tech",
-   "captured": "2026-12-17"
-  }
- ],
- "quy-hoach-binh-duong-sau-sap-nhap-tphcm": [
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu?t=binh-duong",
-   "after": "Thử tra Thủ Dầu Một",
-   "name": "kimq-thu-dau-mot",
-   "alt": "Bản đồ TP.HCM trên quyhoach.kimq.tech với toạ độ ở Thủ Dầu Một (Bình Dương cũ)",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu?t=tphcm",
-   "after": "Cùng cách tra cho Bà Rịa - Vũng Tàu cũ",
-   "name": "kimq-vung-tau",
-   "alt": "Bản đồ TP.HCM trên quyhoach.kimq.tech với toạ độ ở phường Vũng Tàu",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/danh-muc",
-   "after": "Dữ liệu trên bản đồ KimQ",
-   "name": "kimq-danh-muc",
-   "alt": "Danh mục dữ liệu quy hoạch gồm TP.HCM và các tỉnh khác trên quyhoach.kimq.tech",
-   "captured": "2026-12-17"
-  }
- ],
- "ma-thanh-vien-tra-cuu-quy-hoach-mien-phi-duoc-gi": [
-  {
-   "url": "https://quyhoach.kimq.tech/huong-dan",
-   "after": "Miễn phí xem được gì",
-   "name": "kimq-huong-dan",
-   "alt": "Trang hướng dẫn quyhoach.kimq.tech nêu phần miễn phí và phần cần mã",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/tra-cuu?t=hai-phong",
-   "after": "Thử xem bản miễn phí",
-   "name": "kimq-hai-phong",
-   "alt": "Kết quả tra toạ độ ở Hải Phòng với khung mã thành viên",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://quyhoach.kimq.tech/kiem-tra",
-   "after": "Phần cần mã",
-   "name": "kimq-kiem-tra",
-   "alt": "Trang kiểm tra thửa đất trên quyhoach.kimq.tech yêu cầu mã thành viên",
-   "captured": "2026-12-17"
-  }
- ],
- "doanh-nghiep-bo-tron-khoi-dia-chi-dang-ky-la-gi": [
-  {
-   "url": "https://tracuuvipham.kimq.tech/dnbt/",
-   "after": "x",
-   "name": "dnbt-trang-chu",
-   "alt": "Trang doanhnghiepbotron (qua tracuuvipham.kimq.tech/dnbt) với số doanh nghiệp trong danh sách và ngày dữ liệu",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/dnbt/tra-cuu",
-   "after": "x",
-   "name": "dnbt-ket-qua",
-   "alt": "Kết quả tra một mã số thuế: trạng thái Còn hoạt động, không có cảnh báo",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://tracuunnt.gdt.gov.vn/tcnnt/mstdn.jsp",
-   "after": "x",
-   "name": "tracuunnt",
-   "alt": "Trang tra cứu thông tin người nộp thuế của Tổng cục Thuế",
-   "captured": "2026-12-17"
-  }
- ],
- "tam-hoan-xuat-canh-do-no-thue-tra-cuu-theo-mst-cccd": [
-  {
-   "url": "https://tracuuvipham.kimq.tech/thxc/",
-   "after": "x",
-   "name": "thxc-form",
-   "alt": "Trang tra cứu tạm hoãn xuất cảnh với hai ô mã số thuế cá nhân hoặc CCCD",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/thxc/",
-   "after": "x",
-   "name": "thxc-ai-bi-ap-dung",
-   "alt": "Phần giải thích ai có thể bị áp dụng tạm hoãn xuất cảnh, căn cứ Điều 28 Nghị định 252/2026/NĐ-CP",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/thxc/",
-   "after": "x",
-   "name": "thxc-can-cu-phap-ly",
-   "alt": "Phần căn cứ pháp lý trên trang tạm hoãn xuất cảnh: Luật Quản lý thuế 108/2025/QH15 và Nghị định 252/2026/NĐ-CP",
-   "captured": "2026-12-17"
-  }
- ],
- "soi-web-kiem-tra-website-theo-luat-viet-nam": [
-  {
-   "url": "https://tracuuvipham.kimq.tech/soi-web",
-   "after": "x",
-   "name": "soi-web-form",
-   "alt": "Trang Soi Web với ô nhập địa chỉ website và sáu nhóm luật được kiểm",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://tracuuvipham.kimq.tech/soi-web/ket-qua/dnyzgec0ncptwm2e",
-   "after": "x",
-   "name": "soi-web-ket-qua",
-   "alt": "Kết quả quét kimq.tech: mức rủi ro trung bình, 2 điểm cần sửa, 3 chưa xác định, 9 đạt",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://online.gov.vn/",
-   "after": "x",
-   "name": "online-gov",
-   "alt": "Cổng online.gov.vn để tra website thương mại điện tử đã thông báo với Bộ Công Thương",
-   "captured": "2026-12-17"
-  }
- ],
- "tra-cuu-nha-thau-theo-ma-so-thue-ty-le-trung-thau": [
-  {
-   "url": "https://dauthau.io/phan-tich",
-   "after": "x",
-   "name": "phan-tich",
-   "alt": "Trang Nhà thầu, chủ đầu tư trên dauthau.io với bảng nhà thầu xếp theo số gói trúng",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://dauthau.io/nha-thau/2500228415-cong-ty-co-phan-duoc-pham-vinh-phuc",
-   "after": "x",
-   "name": "ho-so-nha-thau",
-   "alt": "Hồ sơ nhà thầu: số gói dự, gói trúng, tỷ lệ trúng, giảm giá trung bình và chủ đầu tư hay trúng",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://dauthau.io/phan-tich",
-   "after": "x",
-   "name": "tim-theo-mst",
-   "alt": "Tìm nhà thầu theo mã số thuế 2500228415 trên dauthau.io",
-   "captured": "2026-12-17"
-  }
- ],
- "quy-dinh-moi-ve-dau-thau-2026-nghi-dinh-349": [
-  {
-   "url": "https://dauthau.io/quy-dinh-moi",
-   "after": "x",
-   "name": "quy-dinh-moi",
-   "alt": "Trang Quy định mới trên dauthau.io: 15 văn bản, 12 về đấu thầu, 3 về đấu giá tài sản",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://kinhtemoitruong.vn/nghi-dinh-3492026nd-cp-nang-nguong-gia-duoc-ap-dung-chi-dinh-thau-119442.html",
-   "after": "x",
-   "name": "kinhtemoitruong",
-   "alt": "Bài trên Kinh tế & Môi trường về Nghị định 349/2026/NĐ-CP nâng ngưỡng chỉ định thầu",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219443",
-   "after": "x",
-   "name": "vanban-chinhphu",
-   "alt": "Thông tư 134/2026/TT-BTC trên vanban.chinhphu.vn",
-   "captured": "2026-12-17"
-  }
- ],
- "tim-goi-thau-theo-tinh-da-nang-ha-noi": [
-  {
-   "url": "https://dauthau.io/goi-thau-tai/da-nang",
-   "after": "x",
-   "name": "da-nang",
-   "alt": "Trang gói thầu tại Đà Nẵng: số tin, gói còn hạn, lĩnh vực và giá gói thầu ở giữa",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://dauthau.io/goi-thau-tai/ha-noi",
-   "after": "x",
-   "name": "ha-noi",
-   "alt": "Trang gói thầu tại Hà Nội trên dauthau.io",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://dauthau.io/goi-thau?loai-tin=khlcnt",
-   "after": "x",
-   "name": "ke-hoach",
-   "alt": "Danh sách gói thầu lọc theo tab Kế hoạch",
-   "captured": "2026-12-17"
-  },
-  {
-   "url": "https://dauthau.io/goi-thau?loai-tin=kqlcnt",
-   "after": "x",
-   "name": "ket-qua",
-   "alt": "Danh sách gói thầu lọc theo tab Kết quả",
-   "captured": "2026-12-17"
-  }
- ]
+  "cau-lenh-tao-anh-ghep-anh-gemini": [
+    {
+      "url": "https://gemini.google/overview/image-generation/",
+      "after": "## Cách tạo ảnh trên Gemini",
+      "name": "gemini-tao-anh",
+      "alt": "Trang giới thiệu tính năng tạo và chỉnh ảnh của Gemini",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://deepmind.google/models/synthid/",
+      "after": "## Xoá logo Gemini trên ảnh được không?",
+      "name": "synthid",
+      "alt": "Trang SynthID của Google DeepMind giải thích dấu thuỷ vân ẩn trên ảnh AI",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://gemini.google/vn/students/?hl=vi",
+      "after": "## Gemini cho sinh viên: dùng miễn phí thế nào?",
+      "name": "gemini-sinh-vien",
+      "alt": "Trang ưu đãi Gemini cho sinh viên Việt Nam",
+      "captured": "2026-11-24"
+    }
+  ],
+  "che-do-ai-google-ai-mode-la-gi": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+      "after": "## Tóm tắt nhanh",
+      "name": "google-blog-ai-mode",
+      "alt": "Bài công bố Chế độ AI trên blog chính thức của Google",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://search.google/ai-in-search/",
+      "after": "## Chế độ AI khác gì AI Overview và Gemini?",
+      "name": "ai-in-search",
+      "alt": "Trang giới thiệu AI trong Google Tìm kiếm",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "after": "## Doanh nghiệp cần làm gì để xuất hiện trong Chế độ AI?",
+      "name": "search-central-ai-features",
+      "alt": "Tài liệu Google Search Central về tính năng AI và website",
+      "captured": "2026-11-24"
+    }
+  ],
+  "claude-design-la-gi": [
+    {
+      "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "after": "## Tóm tắt nhanh",
+      "name": "anthropic-claude-design",
+      "alt": "Bài công bố Claude Design của Anthropic Labs",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://claude.com/pricing",
+      "after": "## Hướng dẫn dùng Claude Design từng bước",
+      "name": "claude-pricing",
+      "alt": "Trang giá các gói Claude",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://www.canva.com/",
+      "after": "## Claude Design có thay được Canva hay Figma?",
+      "name": "canva",
+      "alt": "Trang chủ Canva",
+      "captured": "2026-11-24"
+    }
+  ],
+  "claude-la-gi-so-sanh-cac-goi-claude": [
+    {
+      "url": "https://support.anthropic.com/en/articles/8461763-where-can-i-access-claude-and-which-countries-are-supported",
+      "after": "### Claude có dùng được ở Việt Nam và bằng tiếng Việt không?",
+      "name": "claude-quoc-gia",
+      "alt": "Trang hỗ trợ của Anthropic: Việt Nam nằm trong danh sách quốc gia dùng được Claude",
+      "scrollToText": "Vietnam",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "after": "## Các model Claude hiện có",
+      "name": "claude-models",
+      "alt": "Tài liệu tổng quan các model Claude",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://claude.com/pricing",
+      "after": "## So sánh chi tiết các gói",
+      "name": "claude-pricing",
+      "alt": "Trang giá các gói Claude Free, Pro, Max, Team",
+      "captured": "2026-11-24"
+    }
+  ],
+  "huong-dan-chon-phan-mem-ma-nguon-mo-cho-doanh-nghiep": [
+    {
+      "url": "https://github.com/n8n-io/n8n",
+      "after": "## Bước 1: Đánh giá một repo GitHub trong 10 phút",
+      "name": "github-repo-n8n",
+      "alt": "Trang repo n8n trên GitHub: số sao, commit gần nhất, giấy phép",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://choosealicense.com/licenses/",
+      "after": "## Bước 2: Đọc giấy phép đúng cách",
+      "name": "choosealicense",
+      "alt": "Bảng so sánh các giấy phép mã nguồn mở phổ biến",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://docs.n8n.io/sustainable-use-license/",
+      "after": "## Bước 4: Tự dựng hay dùng giải pháp có sẵn?",
+      "name": "n8n-license",
+      "alt": "Trang giấy phép Sustainable Use License của n8n",
+      "captured": "2026-11-24"
+    }
+  ],
+  "huong-dan-dung-cong-cu-ai-pho-bien": [
+    {
+      "url": "https://chatgpt.com/pricing",
+      "after": "## Miễn phí hay trả phí?",
+      "name": "chatgpt-pricing",
+      "alt": "Trang giá các gói ChatGPT",
+      "waitMs": 7000,
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://gemini.google/overview/image-generation/",
+      "after": "## Chọn công cụ AI theo việc",
+      "name": "gemini-tao-anh",
+      "alt": "Trang tính năng tạo ảnh của Gemini",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://openai.com/enterprise-privacy/",
+      "after": "## 7 quy tắc dùng AI an toàn trong công ty",
+      "name": "openai-enterprise-privacy",
+      "alt": "Trang cam kết quyền riêng tư cho doanh nghiệp của OpenAI",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-10-framework-ai-agent-ma-nguon-mo": [
+    {
+      "url": "https://github.com/langgenius/dify",
+      "after": "## 1. Dify: xây agent bằng giao diện",
+      "name": "github-dify",
+      "alt": "Repo Dify trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/langchain-ai/langchain",
+      "after": "## 2. LangChain: hệ sinh thái lớn nhất",
+      "name": "github-langchain",
+      "alt": "Repo LangChain trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/crewAIInc/crewAI",
+      "after": "## 3. CrewAI: nhóm agent đóng vai",
+      "name": "github-crewai",
+      "alt": "Repo CrewAI trên GitHub",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-7-ai-gateway-ma-nguon-mo": [
+    {
+      "url": "https://github.com/BerriAI/litellm",
+      "after": "## 1. LiteLLM: phổ biến nhất",
+      "name": "github-litellm",
+      "alt": "Repo LiteLLM trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/Portkey-AI/gateway",
+      "after": "## 3. Portkey Gateway: guardrail tích hợp",
+      "name": "github-portkey",
+      "alt": "Repo Portkey Gateway trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/Helicone/helicone",
+      "after": "## 5. Helicone: theo dõi và đo chi phí",
+      "name": "github-helicone",
+      "alt": "Repo Helicone trên GitHub",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-7-repo-chay-llm-noi-bo": [
+    {
+      "url": "https://github.com/ollama/ollama",
+      "after": "## 1. Ollama: cách dễ nhất để bắt đầu",
+      "name": "github-ollama",
+      "alt": "Repo Ollama trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm",
+      "after": "## 3. vLLM: phục vụ nhiều người trên GPU",
+      "name": "github-vllm",
+      "alt": "Repo vLLM trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/open-webui/open-webui",
+      "after": "## 6. Open WebUI: giao diện chat cho cả công ty",
+      "name": "github-open-webui",
+      "alt": "Repo Open WebUI trên GitHub",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-8-cong-cu-tu-dong-hoa-quy-trinh-ma-nguon-mo": [
+    {
+      "url": "https://github.com/n8n-io/n8n",
+      "after": "## 1. n8n: phổ biến nhất, mạnh về AI",
+      "name": "github-n8n",
+      "alt": "Repo n8n trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/apache/airflow",
+      "after": "## 3. Apache Airflow: lịch chạy dữ liệu",
+      "name": "github-airflow",
+      "alt": "Repo Apache Airflow trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/activepieces/activepieces",
+      "after": "## 5. Activepieces: thay Zapier cho người không chuyên",
+      "name": "github-activepieces",
+      "alt": "Repo Activepieces trên GitHub",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-8-phan-mem-erp-ke-toan-ma-nguon-mo": [
+    {
+      "url": "https://github.com/odoo/odoo",
+      "after": "## 1. Odoo: phổ biến nhất, có module Việt Nam",
+      "name": "github-odoo",
+      "alt": "Repo Odoo trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/frappe/erpnext",
+      "after": "## 2. ERPNext: mở hoàn toàn",
+      "name": "github-erpnext",
+      "alt": "Repo ERPNext trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/invoiceninja/invoiceninja",
+      "after": "## 3. Invoice Ninja: báo giá và hoá đơn",
+      "name": "github-invoiceninja",
+      "alt": "Repo Invoice Ninja trên GitHub",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-cong-cu-ai-chinh-sua-anh": [
+    {
+      "url": "https://gemini.google/overview/image-generation/",
+      "after": "## 1. Ghép ảnh, sửa ảnh bằng AI: Gemini (Nano Banana)",
+      "name": "gemini-tao-anh",
+      "alt": "Trang tính năng tạo và chỉnh ảnh của Gemini",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/upscayl/upscayl",
+      "after": "## 4. Làm nét ảnh bằng AI: Upscayl và Real-ESRGAN",
+      "name": "github-upscayl",
+      "alt": "Repo Upscayl trên GitHub",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://contentcredentials.org/verify",
+      "after": "## Cách kiểm tra ảnh có phải do AI tạo không (\"check ảnh AI\")",
+      "name": "content-credentials-verify",
+      "alt": "Công cụ kiểm tra Content Credentials của ảnh",
+      "captured": "2026-11-24"
+    }
+  ],
+  "top-cong-cu-tao-video-ai": [
+    {
+      "url": "https://deepmind.google/models/veo/",
+      "after": "## 1. Google Veo: chân thực, có âm thanh",
+      "name": "deepmind-veo",
+      "alt": "Trang mô hình Veo của Google DeepMind",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://kling.ai/",
+      "after": "## 2. Kling AI: biến ảnh thành video tốt nhất trong tầm giá",
+      "name": "kling-ai",
+      "alt": "Trang chủ Kling AI",
+      "captured": "2026-11-24"
+    },
+    {
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "after": "## 10. Wan và các mô hình mã nguồn mở",
+      "name": "github-wan",
+      "alt": "Repo Wan 2.2 trên GitHub",
+      "captured": "2026-11-24"
+    }
+  ],
+  "viggle-ai-la-gi": [
+    {
+      "url": "https://viggle.ai/",
+      "after": "## Tóm tắt nhanh",
+      "name": "viggle-home",
+      "alt": "Trang chủ Viggle AI",
+      "captured": "2026-11-24",
+      "waitMs": 5000
+    },
+    {
+      "url": "https://viggle.ai/meme/app/mix",
+      "after": "## Cách dùng Viggle AI từng bước",
+      "name": "viggle-mix",
+      "alt": "Giao diện Mix của Viggle AI",
+      "captured": "2026-11-24",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viggle.ai/meme/app/mix",
+      "after": "### Bước 1: Đăng nhập tài khoản",
+      "name": "viggle-sign-in",
+      "alt": "Hộp thoại đăng nhập Viggle hiện ra khi bấm chọn mẫu",
+      "captured": "2026-11-24",
+      "waitUntil": "domcontentloaded",
+      "waitMs": 9000,
+      "clickText": "Browse"
+    },
+    {
+      "url": "https://viggle.ai/pricing",
+      "after": "## Bảng giá Viggle AI",
+      "name": "viggle-pricing",
+      "alt": "Bảng so sánh các gói Viggle AI",
+      "captured": "2026-11-24",
+      "waitMs": 5000,
+      "scrollToText": "Monthly credits",
+      "highlight": false
+    },
+    {
+      "url": "https://viggle.ai/meme",
+      "after": "## Thử thật: làm meme chữ tiếng Việt",
+      "name": "viggle-meme-tieng-viet",
+      "alt": "Thử gõ chữ tiếng Việt có dấu vào trình tạo meme của Viggle",
+      "captured": "2026-11-24",
+      "waitUntil": "domcontentloaded",
+      "waitMs": 8000,
+      "fill": {
+        "Top text": "Sếp bảo làm video quảng cáo",
+        "Bottom text": "Tôi: để Viggle lo"
+      }
+    }
+  ],
+  "giong-doc-ai-tieng-viet": [
+    {
+      "url": "https://vbee.vn/pricing",
+      "after": "## Vbee: nhiều gói nhất cho người làm nội dung",
+      "name": "vbee-pricing",
+      "alt": "Bảng giá các gói Vbee AIVoice",
+      "captured": "2026-11-25",
+      "waitMs": 6000
+    },
+    {
+      "url": "https://docs.fpt.ai/docs/vi/speech/documentation/tts-pricing",
+      "after": "## FPT.AI: gói ký tự trả trước, rõ ràng cho doanh nghiệp",
+      "name": "fptai-tts-pricing",
+      "alt": "Trang bảng giá chuyển văn bản thành giọng nói của FPT.AI",
+      "captured": "2026-11-25",
+      "waitMs": 5000
+    },
+    {
+      "url": "https://viettelai.vn/bang-gia",
+      "after": "## Viettel AI: báo giá theo yêu cầu",
+      "name": "viettelai-bang-gia",
+      "alt": "Trang bảng giá dịch vụ Viettel AI",
+      "captured": "2026-11-25",
+      "waitMs": 6000
+    },
+    {
+      "url": "https://vclip.io/",
+      "after": "## VClip: nhân bản giọng và đọc truyện dài",
+      "name": "vclip-home",
+      "alt": "Trang chủ VClip với công cụ đọc văn bản và nhân bản giọng",
+      "captured": "2026-11-25",
+      "waitMs": 6000
+    }
+  ],
+  "tao-nhac-bang-ai": [
+    {
+      "url": "https://suno.com/pricing",
+      "after": "## Suno: phổ biến nhất, tạo bài hát có lời",
+      "name": "suno-pricing",
+      "alt": "Bảng giá các gói Suno",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.udio.com/pricing",
+      "after": "## Udio: tạo nhạc tốt nhưng đang không cho tải file",
+      "name": "udio-pricing",
+      "alt": "Bảng giá các gói Udio",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded",
+      "clickText": "Accept all",
+      "clickWaitMs": 1500
+    },
+    {
+      "url": "https://elevenlabs.io/music",
+      "after": "## ElevenMusic: nhạc nền cho video, điều khoản rõ ràng",
+      "name": "elevenlabs-music",
+      "alt": "Trang giới thiệu tạo nhạc của ElevenLabs",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "lam-slide-bang-ai": [
+    {
+      "url": "https://gamma.app/pricing",
+      "after": "## Gamma: nhanh nhất, gói miễn phí xuất được PPTX",
+      "name": "gamma-pricing",
+      "alt": "Bảng giá các gói Gamma",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.canva.com/create/ai-presentations/",
+      "after": "## Canva: hợp người đã quen Canva",
+      "name": "canva-ai-presentations",
+      "alt": "Trang tạo bài thuyết trình bằng AI của Canva",
+      "captured": "2026-11-25",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://support.google.com/docs/answer/17111393",
+      "after": "## Gemini trong Google Slides: tạo slide từ tài liệu trong Drive",
+      "name": "gemini-google-slides",
+      "alt": "Hướng dẫn tạo bài thuyết trình bằng Gemini trong Google Slides",
+      "captured": "2026-11-25",
+      "waitMs": 4000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/office/create-a-new-presentation-with-copilot-in-powerpoint-3222ee03-f5a4-4d27-8642-9c387ab4854d",
+      "after": "## Copilot trong PowerPoint: cho doanh nghiệp dùng Microsoft 365",
+      "name": "copilot-powerpoint",
+      "alt": "Hướng dẫn tạo bài thuyết trình bằng Copilot trong PowerPoint",
+      "captured": "2026-11-25",
+      "waitMs": 4000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "higgsfield-ai-la-gi": [
+    {
+      "url": "https://higgsfield.ai/",
+      "after": "## Higgsfield AI làm được gì?",
+      "name": "higgsfield-home",
+      "alt": "Trang chủ Higgsfield AI",
+      "captured": "2026-11-25",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include",
+      "after": "## Gói miễn phí Higgsfield có gì?",
+      "name": "higgsfield-free-plan",
+      "alt": "Trang trợ giúp giải thích gói miễn phí của Higgsfield",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://higgsfield.ai/pricing",
+      "after": "## Bảng giá Higgsfield AI",
+      "name": "higgsfield-pricing",
+      "alt": "Bảng giá các gói Higgsfield AI",
+      "captured": "2026-11-25",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded",
+      "scrollToText": "Starter",
+      "highlight": false
+    }
+  ],
+  "ai-agency-la-gi": [
+    {
+      "url": "https://developers.openai.com/api/docs/guides/your-data",
+      "after": "**Về vận hành**",
+      "name": "openai-your-data",
+      "alt": "Tài liệu của OpenAI về cách xử lý dữ liệu gửi qua API",
+      "captured": "2026-11-25",
+      "waitMs": 4000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://baochinhphu.vn/viet-nam-chinh-thuc-co-luat-tri-tue-nhan-tao-ai-102251210164948585.htm",
+      "after": "## Pháp lý ở Việt Nam cần biết khi làm dự án AI",
+      "name": "luat-tri-tue-nhan-tao",
+      "alt": "Bài Báo Chính phủ đưa tin Quốc hội thông qua Luật Trí tuệ nhân tạo",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://baochinhphu.vn/luat-bao-ve-du-lieu-ca-nhan-chinh-thuc-co-hieu-luc-tu-ngay-mai-1-1-2026-102251231155609721.htm",
+      "after": "## Pháp lý ở Việt Nam cần biết khi làm dự án AI",
+      "name": "luat-bao-ve-du-lieu-ca-nhan",
+      "alt": "Bài Báo Chính phủ về việc Luật Bảo vệ dữ liệu cá nhân có hiệu lực từ 1/1/2026",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tao-video-ai-tu-anh": [
+    {
+      "url": "https://gemini.google/overview/video-generation/",
+      "after": "## Cách tạo video từ ảnh bằng Gemini",
+      "name": "gemini-omni",
+      "alt": "Trang giới thiệu Gemini Omni tạo video từ ảnh",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://kling.ai/app/membership/membership-plan",
+      "after": "## Cách tạo video từ ảnh bằng Kling AI",
+      "name": "kling-pricing",
+      "alt": "Bảng giá các gói Kling AI",
+      "captured": "2026-11-25",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://vidu.com/pricing",
+      "after": "## Cách tạo video từ ảnh bằng Vidu AI",
+      "name": "vidu-pricing",
+      "alt": "Bảng giá các gói Vidu AI",
+      "captured": "2026-11-25",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "gemini-cho-sinh-vien": [
+    {
+      "url": "https://gemini.google/vn/students/?hl=vi",
+      "after": "## Gói Google AI Plus cho sinh viên gồm những gì?",
+      "name": "gemini-students-vn",
+      "alt": "Trang Gemini dành cho sinh viên tại Việt Nam",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://one.google.com/intl/vi_vn/about/",
+      "after": "## Gói AI Plus khác gì AI Pro?",
+      "name": "google-one-vn-gia",
+      "alt": "Bảng giá các gói Google AI trên Google One Việt Nam",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded",
+      "scrollToText": "132k",
+      "highlight": false
+    },
+    {
+      "url": "https://support.google.com/googleone/answer/17422238?hl=vi",
+      "after": "## Cách đăng ký Gemini cho sinh viên từng bước",
+      "name": "google-one-uu-dai-sinh-vien",
+      "alt": "Trang trợ giúp Google One về ưu đãi dành cho sinh viên",
+      "captured": "2026-11-25",
+      "waitMs": 4000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "check-dao-van-ai": [
+    {
+      "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text",
+      "after": "### Bài học từ OpenAI",
+      "name": "openai-ai-classifier",
+      "alt": "Trang công bố công cụ phân loại văn bản AI của OpenAI, có ghi chú đã ngừng cung cấp",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://guides.turnitin.com/hc/en-us/articles/28477544839821-Turnitin-s-AI-Writing-Detection-FAQs",
+      "after": "## Turnitin: phổ biến ở trường đại học, nhưng chưa phát hiện AI cho tiếng Việt",
+      "name": "turnitin-ai-faq",
+      "alt": "Trang câu hỏi thường gặp về phát hiện văn bản AI của Turnitin",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded",
+      "scrollToText": "What languages are supported?",
+      "highlight": true
+    },
+    {
+      "url": "https://gptzero.me/pricing",
+      "after": "## GPTZero: tự kiểm tra trước khi nộp",
+      "name": "gptzero-pricing",
+      "alt": "Bảng giá các gói GPTZero",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "ghep-anh-bang-ai": [
+    {
+      "url": "https://support.google.com/gemini/answer/14286560?hl=vi",
+      "after": "## Cách 1: Ghép ảnh bằng Gemini",
+      "name": "gemini-edit-images",
+      "alt": "Trang trợ giúp tạo và sửa ảnh trong Gemini",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.canva.com/help/using-magic-grab/",
+      "after": "## Cách 2: Canva Magic Grab, tách vật thể rồi kéo thả",
+      "name": "canva-magic-grab",
+      "alt": "Trang trợ giúp Magic Grab của Canva",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://helpx.adobe.com/photoshop/web/edit-images/retouch/add-objects-with-generative-ai.html",
+      "after": "## Cách 3: Photoshop bản web, Generative Fill",
+      "name": "photoshop-generative-fill",
+      "alt": "Trang trợ giúp thêm vật thể bằng AI trong Photoshop web",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "vclip-ai-la-gi": [
+    {
+      "url": "https://vclip.io/",
+      "after": "## VClip TTS: đọc văn bản thành giọng nói",
+      "name": "vclip-doc-van-ban",
+      "alt": "Trang chủ VClip với công cụ đọc văn bản",
+      "scrollToText": "Từ văn bản đến file âm thanh",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://app.vclip.io/",
+      "after": "## VClip Thuyết minh AI: lồng tiếng Việt cho video",
+      "name": "vclip-thuyet-minh",
+      "alt": "Trang thuyết minh video bằng AI của VClip",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://vclip.io/",
+      "after": "## API cho nhà phát triển",
+      "name": "vclip-api",
+      "alt": "Phần giới thiệu API giọng đọc của VClip",
+      "scrollToText": "Thêm giọng đọc tiếng Việt vào sản phẩm",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "ai-tao-hinh-anh": [
+    {
+      "url": "https://gemini.google/overview/image-generation/",
+      "after": "## Gemini (Nano Banana): miễn phí, gõ tiếng Việt tốt",
+      "name": "gemini-nano-banana",
+      "alt": "Trang giới thiệu tạo ảnh bằng Nano Banana trong Gemini",
+      "scrollToText": "Choose the right model",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer",
+      "after": "## Microsoft Designer: miễn phí, hợp làm thiệp và bài đăng",
+      "name": "microsoft-designer-faq",
+      "alt": "Câu hỏi thường gặp về Microsoft Designer",
+      "scrollToText": "Is Microsoft Designer free",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.krea.ai/pricing",
+      "after": "## Krea AI: nhiều mô hình trong một chỗ",
+      "name": "krea-pricing",
+      "alt": "Bảng giá các gói Krea AI",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "hoc-ai-bat-dau-tu-dau": [
+    {
+      "url": "https://www.binhdanhocvuso.gov.vn/",
+      "after": "### Bình dân học vụ số và Bình dân học AI",
+      "name": "binh-dan-hoc-vu-so",
+      "alt": "Nền tảng Bình dân học vụ số",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://grow.google/intl/vi_vn/ai-essentials/",
+      "after": "### Google AI Essentials",
+      "name": "google-ai-essentials",
+      "alt": "Trang khoá Google AI Essentials bản tiếng Việt",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "after": "## Cấp 3: Học làm AI (cho người lập trình)",
+      "name": "google-ml-crash-course",
+      "alt": "Trang Machine Learning Crash Course của Google",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tao-logo-bang-ai": [
+    {
+      "url": "https://www.canva.com/create/logos/",
+      "after": "## 2. Canva: mẫu logo và công cụ AI",
+      "name": "canva-logo",
+      "alt": "Trang tạo logo của Canva",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.adobe.com/express/create/logo",
+      "after": "## 3. Adobe Express: logo miễn phí, có phông chữ Adobe",
+      "name": "adobe-express-logo",
+      "alt": "Trang tạo logo miễn phí của Adobe Express",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://looka.com/pricing/",
+      "after": "## 4. Looka: logo kèm cả bộ nhận diện thương hiệu",
+      "name": "looka-pricing",
+      "alt": "Bảng giá Looka",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "kling-ai": [
+    {
+      "url": "https://kling.ai/",
+      "after": "## Kling AI là gì",
+      "name": "kling-home",
+      "alt": "Trang chủ Kling AI",
+      "captured": "2026-11-25",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://kling.ai/app/membership/membership-plan",
+      "after": "## Bảng giá Kling AI và gói miễn phí",
+      "name": "kling-membership",
+      "alt": "Bảng giá các gói thành viên Kling AI",
+      "scrollToText": "Subscription Comparison",
+      "captured": "2026-11-25",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://kling.ai/docs/user-policy",
+      "after": "## Điều khoản cần đọc trước khi tải ảnh lên",
+      "name": "kling-terms",
+      "alt": "Điều khoản dịch vụ Kling AI, mục cấp phép nội dung",
+      "scrollToText": "4.7.1 Subject to legitimate",
+      "captured": "2026-11-25",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "ai-giai-bai-tap": [
+    {
+      "url": "https://aihay.vn/",
+      "after": "## AI Hay: ứng dụng hỏi đáp AI của Việt Nam",
+      "name": "aihay-home",
+      "alt": "Trang chủ AI Hay",
+      "captured": "2026-11-25",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.gauthmath.com/",
+      "after": "## Gauth: chụp đề toán, ra lời giải từng bước",
+      "name": "gauth-home",
+      "alt": "Trang chủ Gauth",
+      "captured": "2026-11-25",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://support.google.com/gemini/answer/16448384?hl=vi",
+      "after": "## Gemini: chế độ Học có hướng dẫn",
+      "name": "gemini-hoc-co-huong-dan",
+      "alt": "Trang trợ giúp công cụ học tập trong Gemini",
+      "captured": "2026-11-25",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "lam-net-anh-bang-ai": [
+    {
+      "url": "https://www.canva.com/help/upscale-image/",
+      "after": "## 1. Canva Upscale: miễn phí, một cú bấm",
+      "name": "canva-upscale",
+      "alt": "Trang trợ giúp tính năng Upscale của Canva",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/enhance-image-quality-with-generative-upscale.html",
+      "after": "## 2. Photoshop Generative Upscale: chọn mô hình, in khổ lớn",
+      "name": "photoshop-generative-upscale",
+      "alt": "Trang trợ giúp Generative Upscale của Photoshop",
+      "scrollToText": "Enhance image quality with Generative Upscale",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://github.com/upscayl/upscayl",
+      "after": "## 4. Upscayl: miễn phí, mã nguồn mở, ảnh không rời máy",
+      "name": "upscayl-github",
+      "alt": "Trang GitHub của Upscayl",
+      "captured": "2026-11-25",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "prompt-ai": [
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+      "after": "## Prompt AI là gì?",
+      "name": "gemini-prompting-strategies",
+      "alt": "Trang hướng dẫn chiến lược viết prompt của Gemini API",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+      "after": "### 7. Sửa dần, đừng mong đúng ngay lần đầu",
+      "name": "claude-prompt-engineering",
+      "alt": "Trang tổng quan prompt engineering của Claude",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "after": "## Khác biệt nhỏ giữa ChatGPT, Gemini và Claude",
+      "name": "openai-prompt-best-practices",
+      "alt": "Trang hướng dẫn viết prompt cho ChatGPT của OpenAI",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "mo-rong-anh-bang-ai": [
+    {
+      "url": "https://www.canva.com/help/using-magic-expand/",
+      "after": "## Cách 1: Mở rộng ảnh trên Canva (Magic Expand)",
+      "name": "canva-magic-expand",
+      "alt": "Trang trợ giúp Canva hướng dẫn mở rộng ảnh bằng Magic Expand",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://helpx.adobe.com/photoshop/web/edit-images/retouch/expand-images-with-generative-ai.html",
+      "after": "## Cách 2: Mở rộng ảnh bằng Photoshop (Generative Expand)",
+      "name": "photoshop-web-generative-expand",
+      "alt": "Trang trợ giúp Adobe hướng dẫn mở rộng ảnh bằng Generative Expand trên Photoshop web",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://support.google.com/photos/thread/363127706/easy-edits-with-our-new-editor?hl=en",
+      "after": "## Cách 3: Mở rộng ảnh trong Google Photos (Auto frame)",
+      "name": "google-photos-edit",
+      "alt": "Thông báo trình chỉnh sửa mới của Google Photos, mục Reimagine và Auto frame",
+      "scrollToText": "Reimagine and Auto frame",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "vidu-ai": [
+    {
+      "url": "https://www.vidu.com/",
+      "after": "## Vidu AI là gì? Vidu Studio là gì?",
+      "name": "vidu-home",
+      "alt": "Trang chủ Vidu AI",
+      "captured": "2026-11-25",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.vidu.com/pricing",
+      "after": "## Bảng giá Vidu AI",
+      "name": "vidu-pricing",
+      "alt": "Bảng so sánh các gói Vidu AI",
+      "scrollToText": "Q4 model usage: 540P 2 credits/sec",
+      "captured": "2026-11-25",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded",
+      "highlight": false
+    },
+    {
+      "url": "https://www.vidu.com/terms",
+      "after": "## Điều khoản cần đọc trước khi tải ảnh lên",
+      "name": "vidu-terms",
+      "alt": "Điều khoản sử dụng Vidu, mục nội dung và cấp phép",
+      "scrollToText": "3. Content",
+      "captured": "2026-11-25",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "cac-model-claude": [
+    {
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "after": "## Các họ model Claude là gì?",
+      "name": "claude-models-overview",
+      "alt": "Trang tổng quan các model Claude của Anthropic",
+      "scrollToText": "Latest models",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.anthropic.com/news/redeploying-fable-5",
+      "after": "| Đến 07/07/2026 |",
+      "name": "redeploying-fable-5",
+      "alt": "Bài thông báo mở lại Claude Fable 5 của Anthropic",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "after": "| **Claude 3.5 Sonnet** |",
+      "name": "model-deprecations",
+      "alt": "Trang lịch ngừng hỗ trợ các model Claude",
+      "scrollToText": "Model status",
+      "captured": "2026-11-25",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "hs-code-la-gi": [
+    {
+      "url": "https://wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+      "after": "## HS code là gì và dùng để làm gì",
+      "name": "wco-hs",
+      "alt": "Trang \"What is the Harmonized System\" của WCO",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://xnk.kimq.tech/",
+      "after": "## Mã HS có mấy số, đọc thế nào",
+      "name": "xnk-home",
+      "alt": "Trang chủ xnk.kimq.tech với ví dụ mã HS 8516.71.00",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2022-tt-btc-37431.htm",
+      "after": "## Cách tìm HS code cho hàng của bạn",
+      "name": "congbao-tt31",
+      "alt": "Thông tư 31/2022/TT-BTC trên Công báo Chính phủ",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "bieu-thue-xuat-nhap-khau-2026": [
+    {
+      "url": "https://chinhphu.vn/?pageid=27160&docid=208020",
+      "after": "## Biểu thuế xuất nhập khẩu gồm những gì",
+      "name": "nd26",
+      "alt": "Trang Nghị định 26/2023/NĐ-CP trên Cổng thông tin điện tử Chính phủ",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://chinhphu.vn/?pageid=27160&docid=218369",
+      "after": "## Biểu thuế đã được sửa đổi những lần nào",
+      "name": "nd201",
+      "alt": "Trang Nghị định 201/2026/NĐ-CP trên Cổng thông tin điện tử Chính phủ",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://chinhphu.vn/?pageid=27160&docid=214209",
+      "after": "## Thuế GTGT 8% và mốc 31/12/2026",
+      "name": "nq204",
+      "alt": "Trang Nghị quyết 204/2025/QH15 trên Cổng thông tin điện tử Chính phủ",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://xnk.kimq.tech/",
+      "after": "## Ví dụ tra thuế trên xnk.kimq.tech",
+      "name": "xnk-thue",
+      "alt": "Trang chủ xnk.kimq.tech với ví dụ thuế cho mã HS 8516.71.00",
+      "captured": "2026-12-07",
+      "waitMs": 7000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tra-cuu-ma-hs": [
+    {
+      "url": "https://www.customs.gov.vn/",
+      "after": "## Cách 1: Mục tra cứu trên cổng Hải quan",
+      "name": "customs-home",
+      "alt": "Trang chủ cổng Hải quan Việt Nam với mục Tra cứu Biểu thuế - Mã HS",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://vntr.moit.gov.vn/",
+      "after": "## Cách 2: Cơ sở dữ liệu VNTR của Bộ Công Thương",
+      "name": "vntr-home",
+      "alt": "Trang chủ VNTR với ô tìm kiếm hàng hóa theo mã HS hoặc tên hàng",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://vntr.moit.gov.vn/vi/huong-dan-su-dung",
+      "after": "## So sánh nhanh ba cách",
+      "name": "vntr-guide",
+      "alt": "Trang hướng dẫn sử dụng cơ sở dữ liệu VNTR",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://xnk.kimq.tech/",
+      "after": "## Cách 3: Trợ lý hỏi đáp xnk.kimq.tech",
+      "name": "xnk-tra",
+      "alt": "Trang chủ xnk.kimq.tech giới thiệu trợ lý hỏi mã HS trong nhóm Zalo",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "in-ma-vach-hai-quan": [
+    {
+      "url": "https://www.customs.gov.vn/",
+      "after": "## Bước 1: vào đúng trang in",
+      "name": "customs-home",
+      "alt": "Trang chủ cổng Hải quan với mục In bảng kê mã vạch, phương tiện chứa hàng",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://pus.customs.gov.vn/faces/ContainerBarcode",
+      "after": "## Bước 2: điền bốn trường",
+      "name": "pus-barcode",
+      "alt": "Trang In bản kê mã vạch trên pus.customs.gov.vn với bốn trường bắt buộc, để trống",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://www.customs.gov.vn/index.jsp?pageId=136&cid=93",
+      "after": "## Tra cứu thông tin tờ khai hải quan",
+      "name": "customs-tokhai",
+      "alt": "Trang Tra cứu thông tin tờ khai hải quan của Cục Hải quan, để trống",
+      "captured": "2026-12-07",
+      "waitMs": 8000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "kiem-tra-quy-hoach-dat-tphcm": [
+    {
+      "url": "https://gisxaydung.tphcm.gov.vn/",
+      "after": "## Cách 1: Cổng dữ liệu quy hoạch của Sở Quy hoạch - Kiến trúc",
+      "name": "gis-portal",
+      "alt": "Cổng dữ liệu quy hoạch gisxaydung.tphcm.gov.vn của Sở Quy hoạch - Kiến trúc TP.HCM",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://thongtinquyhoach.hochiminhcity.gov.vn/vi",
+      "after": "## Cách 2: Ứng dụng Thông tin Quy hoạch TP.HCM",
+      "name": "tt-portal",
+      "alt": "Bản đồ Thông tin Quy hoạch Thành phố Hồ Chí Minh",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/",
+      "after": "## Cách 3: Bản đồ Tra Đất của KimQ Tech",
+      "name": "qh-home",
+      "alt": "Trang chủ Tra Đất với hộp thông tin của một ô đất ở Thủ Thiêm",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu",
+      "after": "## So sánh nhanh ba cách",
+      "name": "qh-map-tap",
+      "alt": "Hộp thông tin hiện ra khi chạm vào một ô đất trên bản đồ Tra Đất",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "kiem-tra-doanh-nghiep-doi-tac": [
+    {
+      "url": "https://tracuuhoadon.gdt.gov.vn/dnrrvp.html",
+      "after": "## Nơi 1: Cổng \"Doanh nghiệp rủi ro, vi phạm\" của Tổng cục Thuế",
+      "name": "gdt-rrvp",
+      "alt": "Trang tra cứu doanh nghiệp rủi ro vi phạm của Tổng cục Thuế",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://bocaodientu.dkkd.gov.vn",
+      "after": "## Nơi 2: Bố cáo điện tử trên cổng đăng ký doanh nghiệp quốc gia",
+      "name": "bo-cao-dkkd",
+      "alt": "Trang Bố cáo điện tử của cổng đăng ký doanh nghiệp quốc gia",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/",
+      "after": "## Nơi 3: Soi DN của KimQ Tech",
+      "name": "soidn-home",
+      "alt": "Trang chủ Soi DN với ô tìm theo tên hoặc mã số thuế",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
+      "after": "## Nơi 3: Soi DN của KimQ Tech",
+      "name": "soidn-nguon",
+      "alt": "Trang Danh sách nguồn của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/doanh-nghiep/0000000000",
+      "after": "## Khi không có kết quả thì trang trông thế nào",
+      "name": "soidn-tra-thu",
+      "alt": "Trang kết quả của Soi DN khi tra một mã số thuế không có dữ liệu",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tim-goi-thau-tren-muasamcong": [
+    {
+      "url": "https://muasamcong.mof.gov.vn/",
+      "after": "## Bước 1: Tìm trên cổng chính thức",
+      "name": "msc-home",
+      "alt": "Trang chủ Hệ thống mạng đấu thầu quốc gia với ô tìm thông tin đấu thầu",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/goi-thau/ib2600629264-00-2026-xl-134-thi-cong-xay-lap",
+      "after": "## Bước 3: Mở trang chi tiết gói thầu",
+      "name": "dt-chitiet",
+      "alt": "Trang chi tiết một gói thầu trên Săn Thầu với giá, hạn đóng thầu và mốc thời gian",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/ho-so-nang-luc",
+      "after": "## Bước 4: Khai hồ sơ năng lực để lọc gói hợp với bạn",
+      "name": "dt-hsnl",
+      "alt": "Trang Hồ sơ năng lực của Săn Thầu với bước khai thông tin doanh nghiệp",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/cam-nang",
+      "after": "## Bước 5: Đọc hồ sơ mời thầu và bảo lãnh trước khi nộp",
+      "name": "dt-camnang",
+      "alt": "Trang Cẩm nang của Săn Thầu với các bài về hồ sơ mời thầu và bảo lãnh dự thầu",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tim-tai-san-dau-gia": [
+    {
+      "url": "https://dgts.moj.gov.vn/",
+      "after": "## Nơi 1: Cổng Đấu giá tài sản quốc gia",
+      "name": "dgts-home",
+      "alt": "Trang chủ Cổng Đấu giá tài sản quốc gia của Bộ Tư pháp",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/tai-san-dau-gia",
+      "after": "## Nơi 2: Mục Tài sản đấu giá của Săn Thầu",
+      "name": "dt-tsdg",
+      "alt": "Danh sách tài sản đấu giá trên Săn Thầu với giá khởi điểm và số ngày còn lại",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/lua-chon-to-chuc-dau-gia",
+      "after": "## Nơi 3: Lựa chọn tổ chức đấu giá và Kết quả đấu giá",
+      "name": "dt-ltc",
+      "alt": "Mục Lựa chọn tổ chức đấu giá của Săn Thầu với hạn nộp hồ sơ và tổ chức được chọn",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/ket-qua-dau-gia",
+      "after": "## Nơi 3: Lựa chọn tổ chức đấu giá và Kết quả đấu giá",
+      "name": "dt-kqdg",
+      "alt": "Mục Kết quả đấu giá của Săn Thầu với giá trúng so với giá khởi điểm",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "gia-trung-thau-thuoc-y-te": [
+    {
+      "url": "https://dauthau.io/y-te",
+      "after": "## Bước 1: Mở mục Thuốc, thiết bị y tế",
+      "name": "dt-yte",
+      "alt": "Mục Thuốc, thiết bị y tế của Săn Thầu với bảng giá trúng thầu thuốc",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/gia-trung-hang-hoa",
+      "after": "## Bước 3: Dùng tab khác khi cần",
+      "name": "dt-gia",
+      "alt": "Trang Giá trúng hàng hóa của Săn Thầu với ô tìm theo tên hàng",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/nguon-du-lieu",
+      "after": "## Bước 4: Kiểm tra nguồn dữ liệu",
+      "name": "dt-nguon",
+      "alt": "Trang Nguồn dữ liệu của Săn Thầu liệt kê các cổng công khai được tổng hợp",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://dauthau.io/cam-nang",
+      "after": "## Hiểu cách đọc quy định qua Cẩm nang",
+      "name": "dt-camnang",
+      "alt": "Trang Cẩm nang của Săn Thầu",
+      "captured": "2026-12-07",
+      "waitMs": 9000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "pha-an-game-dieu-tra-tren-dien-thoai": [
+    {
+      "url": "https://game.kimq.tech/",
+      "after": "## Vào game: từ trang chủ đến hồ sơ đầu tiên",
+      "name": "home",
+      "alt": "Trang chủ KimQ Game giới thiệu Phá Án, miễn phí và không cần tài khoản",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Cảnh mở đầu và cuộc gọi giao việc",
+      "name": "intro",
+      "alt": "Cảnh mở đầu của hồ sơ 01 với giờ, địa điểm và nút Cầm máy lên",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Bàn hồ sơ: phiếu giao việc và năm tài liệu",
+      "name": "desk",
+      "alt": "Bàn hồ sơ chặng 1 với phiếu giao việc và hai câu cần làm rõ",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Hỏi người liên quan",
+      "name": "people",
+      "alt": "Danh sách ba người liên quan và số lượt thẩm vấn còn lại",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "cach-choi-pha-an-diem-luot-hoi": [
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Năm bước điều tra theo trang hướng dẫn",
+      "name": "howto",
+      "alt": "Trang Cách chơi của Phá Án với năm bước và bảng điểm",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Lượt thẩm vấn: nên tiêu thế nào",
+      "name": "chat",
+      "alt": "Màn hỏi nhân vật với bốn câu gợi ý, ô nhập và số lượt còn lại",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Phiếu kết luận và gợi ý",
+      "name": "form",
+      "alt": "Phiếu kết luận chặng 1 với hai câu trắc nghiệm và nút nộp kết luận",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/#levels",
+      "after": "## Tủ hồ sơ và thứ tự chơi",
+      "name": "tu-ho-so",
+      "alt": "Tủ hồ sơ với hồ sơ 01 mở và hồ sơ 02, 03 bị niêm phong",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "choi-pha-an-cung-nhom-ban": [
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "## Bước 1: Vào trang Lập nhóm điều tra",
+      "name": "vao-nhom",
+      "alt": "Trang Phá Án với nút Nhận vụ đầu tiên và liên kết Lập nhóm điều tra",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/group/",
+      "after": "## Bước 2: Tạo phòng",
+      "name": "tao-phong",
+      "alt": "Trang tạo phòng điều tra với ô nhập tên và danh sách hồ sơ",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/group/",
+      "after": "## Bước 3: Gửi mã phòng hoặc link mời",
+      "name": "phong-cho",
+      "alt": "Phòng chờ với mã phòng, link mời và danh sách thành viên",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "quy-hoach-ha-noi-da-nang-hai-phong": [
+    {
+      "url": "https://quyhoach.kimq.tech/danh-muc",
+      "after": "## Xem danh mục dữ liệu",
+      "name": "danh-muc",
+      "alt": "Trang Danh mục dữ liệu và văn bản của Tra Đất",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu?t=ha-noi",
+      "after": "## Thử chạm ở Hà Nội",
+      "name": "hn-urban",
+      "alt": "Khung \"Chưa có dữ liệu quy hoạch tại đây\" khi chạm ở khu Cầu Giấy, Hà Nội",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu?t=da-nang",
+      "after": "## Thử chạm ở Đà Nẵng",
+      "name": "dn-urban",
+      "alt": "Kết quả \"Đất cây xanh chuyên đề\" khi chạm ở phường An Khê, Đà Nẵng",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "cach-doc-ket-qua-quy-hoach-chuc-nang-dat": [
+    {
+      "url": "https://quyhoach.kimq.tech/huong-dan",
+      "after": "## Bước 1: chức năng đất",
+      "name": "huong-dan",
+      "alt": "Trang Hướng dẫn của Tra Đất",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/",
+      "after": "## Hộp thông tin trên trang chủ",
+      "name": "chamo-ra-gi",
+      "alt": "Phần \"Chạm vào ô đất, ra những gì\" trên trang chủ Tra Đất",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/quy-hoach-phuong/phuong-binh-trung",
+      "after": "## Trang tóm tắt theo phường",
+      "name": "phuong",
+      "alt": "Trang tóm tắt quy hoạch Phường Bình Trưng",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "cach-doc-ket-qua-doanh-nghiep-rui-ro-thue-bhxh": [
+    {
+      "url": "https://tracuuvipham.kimq.tech/huong-dan",
+      "after": "## Bốn bước tra theo trang Hướng dẫn",
+      "name": "huong-dan",
+      "alt": "Trang Hướng dẫn tra cứu của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/huong-dan",
+      "after": "## Đọc từng loại danh sách",
+      "name": "cac-loai-danh-sach",
+      "alt": "Mục \"Các loại danh sách\" trên trang Hướng dẫn của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
+      "after": "## Danh sách nguồn cho biết gì",
+      "name": "nguon",
+      "alt": "Trang Danh sách nguồn của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/doanh-nghiep/0000000000",
+      "after": "## Khi tra ra \"không có kết quả\"",
+      "name": "khong-co-ket-qua",
+      "alt": "Trang kết quả khi tra mã số thuế không tồn tại trên Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "checklist-kiem-tra-nha-cung-cap-truoc-khi-thanh-toan": [
+    {
+      "url": "https://tracuuvipham.kimq.tech/",
+      "after": "## Tám bước kiểm tra",
+      "name": "trang-chu-tra-cuu",
+      "alt": "Ô tra cứu theo tên, mã số thuế hoặc mã đơn vị BHXH trên Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/danh-sach-nguon",
+      "after": "## Nếu kết quả có tên trong danh sách",
+      "name": "nguon-kiem-lan-cuoi",
+      "alt": "Cột \"Kiểm lần cuối\" trên trang Danh sách nguồn của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/kiem-tra-website",
+      "after": "## Nếu kết quả trống",
+      "name": "kiem-tra-website",
+      "alt": "Công cụ Kiểm tra website theo luật Việt Nam của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/dieu-khoan",
+      "after": "## Nhận định của chúng tôi",
+      "name": "dieu-khoan",
+      "alt": "Trang Điều khoản sử dụng của Soi DN",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "anh-ban-hang-ai-tu-anh-chup-san-pham-bang-dien-thoai": [
+    {
+      "url": "https://studio.kimq.tech/",
+      "after": "## Trang chủ trình bày quy trình thế nào",
+      "name": "trang-chu",
+      "alt": "Trang chủ Xưởng AI với ô nhập mô tả tạo ảnh",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://studio.kimq.tech/",
+      "after": "## Sáu kiểu ảnh bán hàng",
+      "name": "kieu-anh-ban-hang",
+      "alt": "Khối \"Ảnh bán hàng từ ảnh chụp sản phẩm\" trên trang chủ Xưởng AI",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-anh?mau=anh-tu-sp-nen-tron",
+      "after": "## Xem trang kiểu \"Nền trắng cho sàn\"",
+      "name": "mau-nen-trang",
+      "alt": "Cửa sổ kiểu \"Ảnh sàn TMĐT từ ảnh chụp của bạn\" với mô tả viết sẵn",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "chon-mau-anh-video-ai-cho-ban-hang": [
+    {
+      "url": "https://studio.kimq.tech/mau",
+      "after": "## Bước 1: lọc theo loại và việc cần làm",
+      "name": "trang-mau",
+      "alt": "Trang Mẫu ảnh và video AI của Xưởng AI",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://studio.kimq.tech/mau?loai=video",
+      "after": "## Bước 3: xem mẫu video",
+      "name": "mau-video",
+      "alt": "Danh sách mẫu video trên Xưởng AI",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://studio.kimq.tech/mau/quang-cao-noi-inox-quai-vang-e4f18e",
+      "after": "## Đọc một trang chi tiết mẫu",
+      "name": "chi-tiet-mau",
+      "alt": "Trang chi tiết mẫu \"Quảng cáo nồi inox quai vàng\"",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "checklist-duyet-anh-video-ai-truoc-khi-dang-quang-cao": [
+    {
+      "url": "https://studio.kimq.tech/dieu-khoan",
+      "after": "## Điều khoản Xưởng AI nói gì về nội dung cấm",
+      "name": "dieu-khoan",
+      "alt": "Trang Điều khoản sử dụng của Xưởng AI",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://studio.kimq.tech/dieu-khoan",
+      "after": "## Giới hạn sử dụng cần biết",
+      "name": "dieu-khoan-khong-duoc-dung",
+      "alt": "Mục \"Không được dùng để\" trên trang Điều khoản của Xưởng AI",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-video",
+      "after": "## Trang Tạo video cho thấy gì",
+      "name": "tao-video",
+      "alt": "Trang Tạo video của Xưởng AI",
+      "captured": "2026-12-07",
+      "waitMs": 5000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "long-tieng-video-ai-sang-tieng-viet-quy-trinh-5-buoc": [
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Bước 1: lấy video nguồn",
+      "name": "trang-chu",
+      "alt": "Trang chủ Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Bước 2: nhận diện và dịch",
+      "name": "nhan-dien-dich",
+      "alt": "Công đoạn \"Lấy lời thoại và dịch\" của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Bước 3: lồng tiếng và phụ đề",
+      "name": "long-tieng",
+      "alt": "Công đoạn \"Lồng tiếng và làm phụ đề\" của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "cau-mo-dau-video-7-kieu-hook-tieng-viet": [
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Bảy kiểu câu mở đầu",
+      "name": "cau-mo-dau",
+      "alt": "Công đoạn \"Dựng clip giữ chân người xem\" với bảy kiểu câu mở đầu",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Cách đặt hook vào kịch bản",
+      "name": "goi-dang-bai",
+      "alt": "Công đoạn \"Tải về đủ bộ để đăng\" của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Lỗi thường gặp",
+      "name": "nam-cong-doan",
+      "alt": "Năm công đoạn của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tu-dong-hoa-tai-video-theo-kenh-va-rui-ro-ban-quyen": [
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Cách 1: theo dõi kênh",
+      "name": "tu-dong-hoa",
+      "alt": "Mục \"Để xưởng tự chạy khi bạn ngủ\" của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Rủi ro tài khoản và cookie",
+      "name": "bao-mat",
+      "alt": "Khối \"Tài khoản và video là của riêng bạn\" của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    },
+    {
+      "url": "https://viral-studio-production-7777e6ca.up.railway.app/",
+      "after": "## Câu hỏi thường gặp",
+      "name": "faq",
+      "alt": "Mục Câu hỏi thường gặp của Viral Studio",
+      "captured": "2026-12-07",
+      "waitMs": 6000,
+      "waitUntil": "domcontentloaded"
+    }
+  ],
+  "tra-cuu-thong-tin-to-khai-hai-quan": [
+    {
+      "url": "https://www.customs.gov.vn/index.jsp?pageId=136&cid=93",
+      "after": "## Trang tra cứu thông tin tờ khai trên cổng hải quan",
+      "name": "hq-tra-cuu-to-khai",
+      "alt": "Trang Tra cứu thông tin tờ khai hải quan với ba ô số tờ khai, mã doanh nghiệp, số chứng minh thư",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://xnk.kimq.tech/",
+      "after": "## So sánh với trợ lý xnk.kimq.tech",
+      "name": "xnk-home",
+      "alt": "Trang chủ trợ lý tra cứu xuất nhập khẩu xnk.kimq.tech với ví dụ hỏi mã HS và thuế",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://www.customs.gov.vn/",
+      "after": "## Cách chúng tôi chọn nội dung",
+      "name": "hq-trang-chu",
+      "alt": "Trang chủ Cổng thông tin điện tử Hải quan Việt Nam",
+      "captured": "2026-12-17"
+    }
+  ],
+  "tra-cuu-no-thue-hai-quan": [
+    {
+      "url": "https://www.customs.gov.vn/index.jsp?pageId=140&cid=1198",
+      "after": "## Trang Tra cứu nợ thuế (theo doanh nghiệp)",
+      "name": "hq-no-thue",
+      "alt": "Trang Tra cứu nợ thuế của Tổng cục Hải quan với các nhóm nợ trong hạn, quá hạn và cưỡng chế",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://www.customs.gov.vn/index.jsp?pageId=135&cid=1197",
+      "after": "## Trang Tra cứu nộp thuế (theo tờ khai)",
+      "name": "hq-nop-thue",
+      "alt": "Trang Tra cứu nộp thuế với hai ô số tờ khai và mã doanh nghiệp",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://epayment.customs.gov.vn/epaymentportal/login",
+      "after": "## Các bước tra cứu",
+      "name": "epayment-login",
+      "alt": "Trang đăng nhập cổng Nộp thuế điện tử 24/7 của hải quan",
+      "captured": "2026-12-17"
+    }
+  ],
+  "cach-tinh-thue-nhap-khau-theo-ma-hs": [
+    {
+      "url": "https://xnk.kimq.tech/ma-hs/84501110",
+      "after": "## Bước 1: Lấy mã HS và mức thuế từ trang tra cứu",
+      "name": "xnk-ma-hs-84501110",
+      "alt": "Trang mã HS 84501110 máy giặt gia dụng với thuế thông thường, ưu đãi và ACFTA",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://xnk.kimq.tech/ma-hs",
+      "after": "## Bước 4: Dùng trợ lý hoặc cổng hải quan",
+      "name": "xnk-ma-hs-list",
+      "alt": "Danh sách 50 mã HS có trang riêng trên xnk.kimq.tech, xếp theo chương",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://kv01.customs.gov.vn/index.jsp?pageId=3244&aid=212106&cid=5278",
+      "after": "## Bước 3: Kiểm tra GTGT và chính sách riêng của mặt hàng",
+      "name": "hq-kv1-vat",
+      "alt": "Bài hướng dẫn kê khai hàng hoá áp dụng thuế GTGT giảm của Hải quan khu vực 1",
+      "captured": "2026-12-17"
+    }
+  ],
+  "ban-do-quy-hoach-ha-noi-tam-nhin-100-nam": [
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu?t=ha-noi",
+      "after": "Thử tra một điểm trên bản đồ KimQ",
+      "name": "kimq-ha-noi",
+      "alt": "Bản đồ quy hoạch Hà Nội trên quyhoach.kimq.tech sau khi nhập toạ độ Hoàn Kiếm",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://quyhoach.hanoi.gov.vn/",
+      "after": "Kênh chính thức của Hà Nội",
+      "name": "hanoi-quyhoach",
+      "alt": "Cổng quyhoach.hanoi.gov.vn (đang vận hành thử)",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/danh-muc",
+      "after": "Dữ liệu Hà Nội trên bản đồ KimQ",
+      "name": "kimq-danh-muc",
+      "alt": "Trang danh mục dữ liệu quy hoạch trên quyhoach.kimq.tech",
+      "captured": "2026-12-17"
+    }
+  ],
+  "quy-hoach-binh-duong-sau-sap-nhap-tphcm": [
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu?t=binh-duong",
+      "after": "Thử tra Thủ Dầu Một",
+      "name": "kimq-thu-dau-mot",
+      "alt": "Bản đồ TP.HCM trên quyhoach.kimq.tech với toạ độ ở Thủ Dầu Một (Bình Dương cũ)",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu?t=tphcm",
+      "after": "Cùng cách tra cho Bà Rịa - Vũng Tàu cũ",
+      "name": "kimq-vung-tau",
+      "alt": "Bản đồ TP.HCM trên quyhoach.kimq.tech với toạ độ ở phường Vũng Tàu",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/danh-muc",
+      "after": "Dữ liệu trên bản đồ KimQ",
+      "name": "kimq-danh-muc",
+      "alt": "Danh mục dữ liệu quy hoạch gồm TP.HCM và các tỉnh khác trên quyhoach.kimq.tech",
+      "captured": "2026-12-17"
+    }
+  ],
+  "ma-thanh-vien-tra-cuu-quy-hoach-mien-phi-duoc-gi": [
+    {
+      "url": "https://quyhoach.kimq.tech/huong-dan",
+      "after": "Miễn phí xem được gì",
+      "name": "kimq-huong-dan",
+      "alt": "Trang hướng dẫn quyhoach.kimq.tech nêu phần miễn phí và phần cần mã",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/tra-cuu?t=hai-phong",
+      "after": "Thử xem bản miễn phí",
+      "name": "kimq-hai-phong",
+      "alt": "Kết quả tra toạ độ ở Hải Phòng với khung mã thành viên",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://quyhoach.kimq.tech/kiem-tra",
+      "after": "Phần cần mã",
+      "name": "kimq-kiem-tra",
+      "alt": "Trang kiểm tra thửa đất trên quyhoach.kimq.tech yêu cầu mã thành viên",
+      "captured": "2026-12-17"
+    }
+  ],
+  "doanh-nghiep-bo-tron-khoi-dia-chi-dang-ky-la-gi": [
+    {
+      "url": "https://tracuuvipham.kimq.tech/dnbt/",
+      "after": "x",
+      "name": "dnbt-trang-chu",
+      "alt": "Trang doanhnghiepbotron (qua tracuuvipham.kimq.tech/dnbt) với số doanh nghiệp trong danh sách và ngày dữ liệu",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/dnbt/tra-cuu",
+      "after": "x",
+      "name": "dnbt-ket-qua",
+      "alt": "Kết quả tra một mã số thuế: trạng thái Còn hoạt động, không có cảnh báo",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://tracuunnt.gdt.gov.vn/tcnnt/mstdn.jsp",
+      "after": "x",
+      "name": "tracuunnt",
+      "alt": "Trang tra cứu thông tin người nộp thuế của Tổng cục Thuế",
+      "captured": "2026-12-17"
+    }
+  ],
+  "tam-hoan-xuat-canh-do-no-thue-tra-cuu-theo-mst-cccd": [
+    {
+      "url": "https://tracuuvipham.kimq.tech/thxc/",
+      "after": "x",
+      "name": "thxc-form",
+      "alt": "Trang tra cứu tạm hoãn xuất cảnh với hai ô mã số thuế cá nhân hoặc CCCD",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/thxc/",
+      "after": "x",
+      "name": "thxc-ai-bi-ap-dung",
+      "alt": "Phần giải thích ai có thể bị áp dụng tạm hoãn xuất cảnh, căn cứ Điều 28 Nghị định 252/2026/NĐ-CP",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/thxc/",
+      "after": "x",
+      "name": "thxc-can-cu-phap-ly",
+      "alt": "Phần căn cứ pháp lý trên trang tạm hoãn xuất cảnh: Luật Quản lý thuế 108/2025/QH15 và Nghị định 252/2026/NĐ-CP",
+      "captured": "2026-12-17"
+    }
+  ],
+  "soi-web-kiem-tra-website-theo-luat-viet-nam": [
+    {
+      "url": "https://tracuuvipham.kimq.tech/soi-web",
+      "after": "x",
+      "name": "soi-web-form",
+      "alt": "Trang Soi Web với ô nhập địa chỉ website và sáu nhóm luật được kiểm",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://tracuuvipham.kimq.tech/soi-web/ket-qua/dnyzgec0ncptwm2e",
+      "after": "x",
+      "name": "soi-web-ket-qua",
+      "alt": "Kết quả quét kimq.tech: mức rủi ro trung bình, 2 điểm cần sửa, 3 chưa xác định, 9 đạt",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://online.gov.vn/",
+      "after": "x",
+      "name": "online-gov",
+      "alt": "Cổng online.gov.vn để tra website thương mại điện tử đã thông báo với Bộ Công Thương",
+      "captured": "2026-12-17"
+    }
+  ],
+  "tra-cuu-nha-thau-theo-ma-so-thue-ty-le-trung-thau": [
+    {
+      "url": "https://dauthau.io/phan-tich",
+      "after": "x",
+      "name": "phan-tich",
+      "alt": "Trang Nhà thầu, chủ đầu tư trên dauthau.io với bảng nhà thầu xếp theo số gói trúng",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://dauthau.io/nha-thau/2500228415-cong-ty-co-phan-duoc-pham-vinh-phuc",
+      "after": "x",
+      "name": "ho-so-nha-thau",
+      "alt": "Hồ sơ nhà thầu: số gói dự, gói trúng, tỷ lệ trúng, giảm giá trung bình và chủ đầu tư hay trúng",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://dauthau.io/phan-tich",
+      "after": "x",
+      "name": "tim-theo-mst",
+      "alt": "Tìm nhà thầu theo mã số thuế 2500228415 trên dauthau.io",
+      "captured": "2026-12-17"
+    }
+  ],
+  "quy-dinh-moi-ve-dau-thau-2026-nghi-dinh-349": [
+    {
+      "url": "https://dauthau.io/quy-dinh-moi",
+      "after": "x",
+      "name": "quy-dinh-moi",
+      "alt": "Trang Quy định mới trên dauthau.io: 15 văn bản, 12 về đấu thầu, 3 về đấu giá tài sản",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://kinhtemoitruong.vn/nghi-dinh-3492026nd-cp-nang-nguong-gia-duoc-ap-dung-chi-dinh-thau-119442.html",
+      "after": "x",
+      "name": "kinhtemoitruong",
+      "alt": "Bài trên Kinh tế & Môi trường về Nghị định 349/2026/NĐ-CP nâng ngưỡng chỉ định thầu",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219443",
+      "after": "x",
+      "name": "vanban-chinhphu",
+      "alt": "Thông tư 134/2026/TT-BTC trên vanban.chinhphu.vn",
+      "captured": "2026-12-17"
+    }
+  ],
+  "tim-goi-thau-theo-tinh-da-nang-ha-noi": [
+    {
+      "url": "https://dauthau.io/goi-thau-tai/da-nang",
+      "after": "x",
+      "name": "da-nang",
+      "alt": "Trang gói thầu tại Đà Nẵng: số tin, gói còn hạn, lĩnh vực và giá gói thầu ở giữa",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://dauthau.io/goi-thau-tai/ha-noi",
+      "after": "x",
+      "name": "ha-noi",
+      "alt": "Trang gói thầu tại Hà Nội trên dauthau.io",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://dauthau.io/goi-thau?loai-tin=khlcnt",
+      "after": "x",
+      "name": "ke-hoach",
+      "alt": "Danh sách gói thầu lọc theo tab Kế hoạch",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://dauthau.io/goi-thau?loai-tin=kqlcnt",
+      "after": "x",
+      "name": "ket-qua",
+      "alt": "Danh sách gói thầu lọc theo tab Kết quả",
+      "captured": "2026-12-17"
+    }
+  ],
+  "quan-ly-luu-tru-va-gioi-han-xuong-ai-studio": [
+    {
+      "url": "https://studio.kimq.tech/huong-dan",
+      "after": "x",
+      "name": "huong-dan",
+      "alt": "Trang Hướng dẫn của Xưởng AI",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/hoi-dap",
+      "after": "x",
+      "name": "hoi-dap",
+      "alt": "Trang Hỏi đáp của Xưởng AI",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/bao-mat",
+      "after": "x",
+      "name": "bao-mat",
+      "alt": "Trang Bảo mật của Xưởng AI",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/video-hot",
+      "after": "x",
+      "name": "video-hot",
+      "alt": "Trang Video hot của Xưởng AI",
+      "captured": "2026-12-17"
+    }
+  ],
+  "tao-anh-ai-bang-tieng-viet-thu-that": [
+    {
+      "url": "https://studio.kimq.tech/tao-anh",
+      "after": "x",
+      "name": "trang-tao-anh",
+      "alt": "Trang Tạo ảnh của Xưởng AI: ô mô tả, chọn tỉ lệ 9:16, số ảnh và nút Tạo",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-anh",
+      "after": "x",
+      "name": "nhap-mo-ta",
+      "alt": "Ô mô tả đã nhập câu lệnh tiếng Việt về ly cà phê sữa đá",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-anh",
+      "after": "x",
+      "name": "ket-qua",
+      "alt": "Mục Vừa tạo hiện ảnh ly cà phê sữa đá trên bàn gỗ sau khi tạo xong",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/thu-vien",
+      "after": "x",
+      "name": "thu-vien",
+      "alt": "Trang Ảnh, Video đã tạo với một ảnh và thẻ lọc Tất cả, Ảnh, Video",
+      "captured": "2026-12-17"
+    }
+  ],
+  "tao-video-ai-tu-mo-ta-tieng-viet-thu-that": [
+    {
+      "url": "https://studio.kimq.tech/tao-video",
+      "after": "x",
+      "name": "trang-tao-video",
+      "alt": "Trang Tạo video của Xưởng AI",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-video",
+      "after": "x",
+      "name": "nhap-mo-ta",
+      "alt": "Ô mô tả video đã nhập, tỉ lệ 9:16",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-video",
+      "after": "x",
+      "name": "dang-xu-ly",
+      "alt": "Màn hình đang xử lý video với thông báo còn khoảng 1 phút",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://studio.kimq.tech/tao-video",
+      "after": "x",
+      "name": "ket-qua",
+      "alt": "Kết quả video 10 giây với các nút Lấy ảnh đầu, Lưu ảnh cuối, Tải video, Tạo lại, Đăng bài",
+      "captured": "2026-12-17"
+    }
+  ]
 }
