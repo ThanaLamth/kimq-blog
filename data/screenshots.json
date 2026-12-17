@@ -1850,5 +1850,74 @@
    "alt": "Trang kiểm tra thửa đất trên quyhoach.kimq.tech yêu cầu mã thành viên",
    "captured": "2026-12-17"
   }
+ ],
+ "doanh-nghiep-bo-tron-khoi-dia-chi-dang-ky-la-gi": [
+  {
+   "url": "https://tracuuvipham.kimq.tech/dnbt/",
+   "after": "x",
+   "name": "dnbt-trang-chu",
+   "alt": "Trang doanhnghiepbotron (qua tracuuvipham.kimq.tech/dnbt) với số doanh nghiệp trong danh sách và ngày dữ liệu",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/dnbt/tra-cuu",
+   "after": "x",
+   "name": "dnbt-ket-qua",
+   "alt": "Kết quả tra một mã số thuế: trạng thái Còn hoạt động, không có cảnh báo",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://tracuunnt.gdt.gov.vn/tcnnt/mstdn.jsp",
+   "after": "x",
+   "name": "tracuunnt",
+   "alt": "Trang tra cứu thông tin người nộp thuế của Tổng cục Thuế",
+   "captured": "2026-12-17"
+  }
+ ],
+ "tam-hoan-xuat-canh-do-no-thue-tra-cuu-theo-mst-cccd": [
+  {
+   "url": "https://tracuuvipham.kimq.tech/thxc/",
+   "after": "x",
+   "name": "thxc-form",
+   "alt": "Trang tra cứu tạm hoãn xuất cảnh với hai ô mã số thuế cá nhân hoặc CCCD",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/thxc/",
+   "after": "x",
+   "name": "thxc-ai-bi-ap-dung",
+   "alt": "Phần giải thích ai có thể bị áp dụng tạm hoãn xuất cảnh, căn cứ Điều 28 Nghị định 252/2026/NĐ-CP",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/thxc/",
+   "after": "x",
+   "name": "thxc-can-cu-phap-ly",
+   "alt": "Phần căn cứ pháp lý trên trang tạm hoãn xuất cảnh: Luật Quản lý thuế 108/2025/QH15 và Nghị định 252/2026/NĐ-CP",
+   "captured": "2026-12-17"
+  }
+ ],
+ "soi-web-kiem-tra-website-theo-luat-viet-nam": [
+  {
+   "url": "https://tracuuvipham.kimq.tech/soi-web",
+   "after": "x",
+   "name": "soi-web-form",
+   "alt": "Trang Soi Web với ô nhập địa chỉ website và sáu nhóm luật được kiểm",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://tracuuvipham.kimq.tech/soi-web/ket-qua/dnyzgec0ncptwm2e",
+   "after": "x",
+   "name": "soi-web-ket-qua",
+   "alt": "Kết quả quét kimq.tech: mức rủi ro trung bình, 2 điểm cần sửa, 3 chưa xác định, 9 đạt",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://online.gov.vn/",
+   "after": "x",
+   "name": "online-gov",
+   "alt": "Cổng online.gov.vn để tra website thương mại điện tử đã thông báo với Bộ Công Thương",
+   "captured": "2026-12-17"
+  }
  ]
 }
