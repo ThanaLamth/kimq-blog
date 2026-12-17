@@ -2085,5 +2085,81 @@
       "alt": "Kết quả video 10 giây với các nút Lấy ảnh đầu, Lưu ảnh cuối, Tải video, Tạo lại, Đăng bài",
       "captured": "2026-12-17"
     }
+  ],
+  "meo-suy-luan-nhu-tham-tu-khi-choi-pha-an": [
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "x",
+      "name": "man-gioi-thieu-ho-so",
+      "alt": "Màn giới thiệu hồ sơ 01 Kiện hàng rơi xuống: mức độ dễ, 2 chặng",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "x",
+      "name": "ho-so-5-tai-lieu",
+      "alt": "Màn Hồ sơ chặng 1 với 5 tài liệu và phiếu giao việc",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "x",
+      "name": "nguoi-lien-quan",
+      "alt": "Tab Người liên quan: ba nhân vật và 12 điểm thẩm vấn",
+      "captured": "2026-12-17"
+    }
+  ],
+  "so-sanh-pha-an-cluedo-ma-soi-deception-cho-nhom-ban": [
+    {
+      "url": "https://game.kimq.tech/",
+      "after": "x",
+      "name": "trang-chu",
+      "alt": "Trang chủ KimQ Game: mở là chơi, không cần cài app",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/",
+      "after": "x",
+      "name": "cach-bat-dau",
+      "alt": "Mục Cách bắt đầu và câu hỏi thường gặp trên KimQ Game",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "x",
+      "name": "bat-dau-pha-an",
+      "alt": "Trang Phá Án với lựa chọn chơi không cần đăng nhập và Lập nhóm điều tra",
+      "captured": "2026-12-17"
+    }
+  ],
+  "ba-ho-so-pha-an-nen-choi-ho-so-nao-truoc": [
+    {
+      "url": "https://game.kimq.tech/",
+      "after": "x",
+      "name": "ba-ho-so",
+      "alt": "Ba hồ sơ của Phá Án với mức độ và số chặng",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "x",
+      "name": "man-gioi-thieu-ho-so",
+      "alt": "Màn giới thiệu hồ sơ 01",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/pha-an/",
+      "after": "x",
+      "name": "bat-dau-pha-an",
+      "alt": "Trang Phá Án khi chưa đăng nhập",
+      "captured": "2026-12-17"
+    },
+    {
+      "url": "https://game.kimq.tech/",
+      "after": "x",
+      "name": "cach-bat-dau",
+      "alt": "Mục Cách bắt đầu của KimQ Game",
+      "captured": "2026-12-17"
+    }
   ]
 }
