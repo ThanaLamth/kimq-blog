@@ -1712,5 +1712,74 @@
    "waitMs": 6000,
    "waitUntil": "domcontentloaded"
   }
+ ],
+ "tra-cuu-thong-tin-to-khai-hai-quan": [
+  {
+   "url": "https://www.customs.gov.vn/index.jsp?pageId=136&cid=93",
+   "after": "## Trang tra cứu thông tin tờ khai trên cổng hải quan",
+   "name": "hq-tra-cuu-to-khai",
+   "alt": "Trang Tra cứu thông tin tờ khai hải quan với ba ô số tờ khai, mã doanh nghiệp, số chứng minh thư",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://xnk.kimq.tech/",
+   "after": "## So sánh với trợ lý xnk.kimq.tech",
+   "name": "xnk-home",
+   "alt": "Trang chủ trợ lý tra cứu xuất nhập khẩu xnk.kimq.tech với ví dụ hỏi mã HS và thuế",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://www.customs.gov.vn/",
+   "after": "## Cách chúng tôi chọn nội dung",
+   "name": "hq-trang-chu",
+   "alt": "Trang chủ Cổng thông tin điện tử Hải quan Việt Nam",
+   "captured": "2026-12-17"
+  }
+ ],
+ "tra-cuu-no-thue-hai-quan": [
+  {
+   "url": "https://www.customs.gov.vn/index.jsp?pageId=140&cid=1198",
+   "after": "## Trang Tra cứu nợ thuế (theo doanh nghiệp)",
+   "name": "hq-no-thue",
+   "alt": "Trang Tra cứu nợ thuế của Tổng cục Hải quan với các nhóm nợ trong hạn, quá hạn và cưỡng chế",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://www.customs.gov.vn/index.jsp?pageId=135&cid=1197",
+   "after": "## Trang Tra cứu nộp thuế (theo tờ khai)",
+   "name": "hq-nop-thue",
+   "alt": "Trang Tra cứu nộp thuế với hai ô số tờ khai và mã doanh nghiệp",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://epayment.customs.gov.vn/epaymentportal/login",
+   "after": "## Các bước tra cứu",
+   "name": "epayment-login",
+   "alt": "Trang đăng nhập cổng Nộp thuế điện tử 24/7 của hải quan",
+   "captured": "2026-12-17"
+  }
+ ],
+ "cach-tinh-thue-nhap-khau-theo-ma-hs": [
+  {
+   "url": "https://xnk.kimq.tech/ma-hs/84501110",
+   "after": "## Bước 1: Lấy mã HS và mức thuế từ trang tra cứu",
+   "name": "xnk-ma-hs-84501110",
+   "alt": "Trang mã HS 84501110 máy giặt gia dụng với thuế thông thường, ưu đãi và ACFTA",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://xnk.kimq.tech/ma-hs",
+   "after": "## Bước 4: Dùng trợ lý hoặc cổng hải quan",
+   "name": "xnk-ma-hs-list",
+   "alt": "Danh sách 50 mã HS có trang riêng trên xnk.kimq.tech, xếp theo chương",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://kv01.customs.gov.vn/index.jsp?pageId=3244&aid=212106&cid=5278",
+   "after": "## Bước 3: Kiểm tra GTGT và chính sách riêng của mặt hàng",
+   "name": "hq-kv1-vat",
+   "alt": "Bài hướng dẫn kê khai hàng hoá áp dụng thuế GTGT giảm của Hải quan khu vực 1",
+   "captured": "2026-12-17"
+  }
  ]
 }
