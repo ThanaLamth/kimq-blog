@@ -1919,5 +1919,81 @@
    "alt": "Cổng online.gov.vn để tra website thương mại điện tử đã thông báo với Bộ Công Thương",
    "captured": "2026-12-17"
   }
+ ],
+ "tra-cuu-nha-thau-theo-ma-so-thue-ty-le-trung-thau": [
+  {
+   "url": "https://dauthau.io/phan-tich",
+   "after": "x",
+   "name": "phan-tich",
+   "alt": "Trang Nhà thầu, chủ đầu tư trên dauthau.io với bảng nhà thầu xếp theo số gói trúng",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://dauthau.io/nha-thau/2500228415-cong-ty-co-phan-duoc-pham-vinh-phuc",
+   "after": "x",
+   "name": "ho-so-nha-thau",
+   "alt": "Hồ sơ nhà thầu: số gói dự, gói trúng, tỷ lệ trúng, giảm giá trung bình và chủ đầu tư hay trúng",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://dauthau.io/phan-tich",
+   "after": "x",
+   "name": "tim-theo-mst",
+   "alt": "Tìm nhà thầu theo mã số thuế 2500228415 trên dauthau.io",
+   "captured": "2026-12-17"
+  }
+ ],
+ "quy-dinh-moi-ve-dau-thau-2026-nghi-dinh-349": [
+  {
+   "url": "https://dauthau.io/quy-dinh-moi",
+   "after": "x",
+   "name": "quy-dinh-moi",
+   "alt": "Trang Quy định mới trên dauthau.io: 15 văn bản, 12 về đấu thầu, 3 về đấu giá tài sản",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://kinhtemoitruong.vn/nghi-dinh-3492026nd-cp-nang-nguong-gia-duoc-ap-dung-chi-dinh-thau-119442.html",
+   "after": "x",
+   "name": "kinhtemoitruong",
+   "alt": "Bài trên Kinh tế & Môi trường về Nghị định 349/2026/NĐ-CP nâng ngưỡng chỉ định thầu",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219443",
+   "after": "x",
+   "name": "vanban-chinhphu",
+   "alt": "Thông tư 134/2026/TT-BTC trên vanban.chinhphu.vn",
+   "captured": "2026-12-17"
+  }
+ ],
+ "tim-goi-thau-theo-tinh-da-nang-ha-noi": [
+  {
+   "url": "https://dauthau.io/goi-thau-tai/da-nang",
+   "after": "x",
+   "name": "da-nang",
+   "alt": "Trang gói thầu tại Đà Nẵng: số tin, gói còn hạn, lĩnh vực và giá gói thầu ở giữa",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://dauthau.io/goi-thau-tai/ha-noi",
+   "after": "x",
+   "name": "ha-noi",
+   "alt": "Trang gói thầu tại Hà Nội trên dauthau.io",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://dauthau.io/goi-thau?loai-tin=khlcnt",
+   "after": "x",
+   "name": "ke-hoach",
+   "alt": "Danh sách gói thầu lọc theo tab Kế hoạch",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://dauthau.io/goi-thau?loai-tin=kqlcnt",
+   "after": "x",
+   "name": "ket-qua",
+   "alt": "Danh sách gói thầu lọc theo tab Kết quả",
+   "captured": "2026-12-17"
+  }
  ]
 }
