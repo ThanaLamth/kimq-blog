@@ -1781,5 +1781,74 @@
    "alt": "Bài hướng dẫn kê khai hàng hoá áp dụng thuế GTGT giảm của Hải quan khu vực 1",
    "captured": "2026-12-17"
   }
+ ],
+ "ban-do-quy-hoach-ha-noi-tam-nhin-100-nam": [
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu?t=ha-noi",
+   "after": "Thử tra một điểm trên bản đồ KimQ",
+   "name": "kimq-ha-noi",
+   "alt": "Bản đồ quy hoạch Hà Nội trên quyhoach.kimq.tech sau khi nhập toạ độ Hoàn Kiếm",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://quyhoach.hanoi.gov.vn/",
+   "after": "Kênh chính thức của Hà Nội",
+   "name": "hanoi-quyhoach",
+   "alt": "Cổng quyhoach.hanoi.gov.vn (đang vận hành thử)",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/danh-muc",
+   "after": "Dữ liệu Hà Nội trên bản đồ KimQ",
+   "name": "kimq-danh-muc",
+   "alt": "Trang danh mục dữ liệu quy hoạch trên quyhoach.kimq.tech",
+   "captured": "2026-12-17"
+  }
+ ],
+ "quy-hoach-binh-duong-sau-sap-nhap-tphcm": [
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu?t=binh-duong",
+   "after": "Thử tra Thủ Dầu Một",
+   "name": "kimq-thu-dau-mot",
+   "alt": "Bản đồ TP.HCM trên quyhoach.kimq.tech với toạ độ ở Thủ Dầu Một (Bình Dương cũ)",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu?t=tphcm",
+   "after": "Cùng cách tra cho Bà Rịa - Vũng Tàu cũ",
+   "name": "kimq-vung-tau",
+   "alt": "Bản đồ TP.HCM trên quyhoach.kimq.tech với toạ độ ở phường Vũng Tàu",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/danh-muc",
+   "after": "Dữ liệu trên bản đồ KimQ",
+   "name": "kimq-danh-muc",
+   "alt": "Danh mục dữ liệu quy hoạch gồm TP.HCM và các tỉnh khác trên quyhoach.kimq.tech",
+   "captured": "2026-12-17"
+  }
+ ],
+ "ma-thanh-vien-tra-cuu-quy-hoach-mien-phi-duoc-gi": [
+  {
+   "url": "https://quyhoach.kimq.tech/huong-dan",
+   "after": "Miễn phí xem được gì",
+   "name": "kimq-huong-dan",
+   "alt": "Trang hướng dẫn quyhoach.kimq.tech nêu phần miễn phí và phần cần mã",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/tra-cuu?t=hai-phong",
+   "after": "Thử xem bản miễn phí",
+   "name": "kimq-hai-phong",
+   "alt": "Kết quả tra toạ độ ở Hải Phòng với khung mã thành viên",
+   "captured": "2026-12-17"
+  },
+  {
+   "url": "https://quyhoach.kimq.tech/kiem-tra",
+   "after": "Phần cần mã",
+   "name": "kimq-kiem-tra",
+   "alt": "Trang kiểm tra thửa đất trên quyhoach.kimq.tech yêu cầu mã thành viên",
+   "captured": "2026-12-17"
+  }
  ]
 }
