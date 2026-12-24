@@ -99,6 +99,8 @@ Danh sách dưới đây là thông lệ kiểm tra chung, không phải kết l
 4. **Đối chiếu hóa đơn với giao dịch thực tế.** Hóa đơn phải khớp hàng hóa, dịch vụ, giá trị và chứng từ thanh toán. Đây chính là hướng mà bài của Bộ Tài chính mô tả cơ quan thuế đang nhìn vào.
 5. **Lưu hồ sơ kiểm tra.** Ảnh chụp kết quả tra cứu kèm ngày giờ giúp chứng minh bạn đã thận trọng.
 
+Cùng loạt tổng kết 2026 còn có [AI trong xuất nhập khẩu và hải quan](tong-ket-2026-ai-trong-xuat-nhap-khau-va-hai-quan-viet-nam.md), [AI trong đấu thầu và mua sắm công](tong-ket-2026-ai-trong-dau-thau-va-mua-sam-cong.md) và [AI trong quy hoạch, đất đai và bản đồ](tong-ket-2026-ai-trong-quy-hoach-dat-dai-va-ban-do.md). Ở các lĩnh vực đó, phần AI chủ yếu mới là kế hoạch; riêng ngành thuế có nhiều công bố cụ thể hơn.
+
 ## Những việc chưa kiểm tra
 
 - Tiêu chí, thuật toán và độ chính xác của hệ số K, Graph Analysis, chatbot AI hay bất kỳ công cụ AI nào của cơ quan thuế; các bài chúng tôi đọc không công bố.
