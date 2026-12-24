@@ -74,7 +74,7 @@ Trang Việt Nam của USTR ghi: thương mại hàng hóa Mỹ - Việt Nam nă
 5. **Hỏi người nhập khẩu hoặc đại lý hải quan ở Mỹ** mức họ thực tế được tính, trước khi báo giá DDP.
 6. **Lưu ảnh chụp văn bản và ngày tra** làm bằng chứng nội bộ.
 
-Xem thêm: [Incoterms và ai trả thuế](cach-tinh-thue-nhap-khau-theo-ma-hs.md) (phía Việt Nam), [hàng chuyển phát nhanh bị giữ](don-hang-dang-duoc-hai-quan-xu-ly.md).
+Xem thêm: [cách tính thuế nhập khẩu theo mã HS](cach-tinh-thue-nhap-khau-theo-ma-hs.md) (phía Việt Nam), [hàng chuyển phát nhanh bị giữ](don-hang-dang-duoc-hai-quan-xu-ly.md).
 
 ## Câu hỏi thường gặp
 
@@ -82,7 +82,7 @@ Xem thêm: [Incoterms và ai trả thuế](cach-tinh-thue-nhap-khau-theo-ma-hs.m
 Chúng tôi không khẳng định được. Văn bản chính thức chúng tôi đọc nêu 20% trong khuôn khổ tháng 10/2025 và phụ thu 10% theo Section 122 đến 24/07/2026. Chúng tôi không tìm được nguồn chính thức cho giai đoạn sau đó. Hãy tra USTR trước khi báo giá.
 
 ### Section 122 là gì?
-Là điều 122 của Đạo luật Thương mại 1974, được Tuyên bố ngày 20/02/2026 dẫn làm căn cứ để áp phụ thu nhập khẩu vì lý do cán cân thanh toán. Văn bản không nêu tên riêng Việt Nam mà áp cho phần lớn hàng nhập khẩu.
+Là điều 122 của Đạo luật Thương mại 1974, được Tuyên bố ngày 20/02/2026 dẫn làm căn cứ để áp phụ thu nhập khẩu vì lý do cán cân thanh toán. Phần nội dung chính của văn bản nêu phụ thu áp cho hàng nhập khẩu nói chung, trừ các danh mục ở phụ lục; chúng tôi không đọc kỹ các phụ lục.
 
 ### Khuôn khổ 26/10/2025 đã là hiệp định chưa?
 Theo chính Fact Sheet, hai bên sẽ tiếp tục đàm phán để chốt hiệp định. Chúng tôi không thấy trong trang đã đọc văn bản hiệp định đã ký.
