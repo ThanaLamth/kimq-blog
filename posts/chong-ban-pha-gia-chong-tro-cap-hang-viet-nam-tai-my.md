@@ -61,9 +61,27 @@ Ngoài AD/CVD, trang còn nhắc điều tra bảo vệ toàn cầu theo điều
 
 Theo ITA, bảng ADCVD Proceedings trình bày thông tin về các điều tra, lệnh và thỏa thuận đình chỉ hiện hành. Muốn tìm theo số HTS, xem phạm vi sản phẩm hoặc xem hạn chót sắp tới, hãy dùng cổng AD/CVD search portal. ITA cũng hướng dẫn cách xuất dữ liệu ra Excel từ bảng. Khi chúng tôi mở trang, vùng bảng không hiện dữ liệu; hãy thử lại bằng trình duyệt thông thường.
 
+## Thuật ngữ bạn sẽ gặp khi tra
+
+| Thuật ngữ | Nghĩa theo các trang chúng tôi đọc |
+|---|---|
+| AD/CVD | Chống bán phá giá (antidumping) và chống trợ cấp (countervailing duty), điều tra theo Title VII của Đạo luật Thuế quan 1930 |
+| Five-year review | Rà soát các lệnh AD/CVD hiện có; USITC đăng lịch rà soát sắp tới ở mục Future 5-Year Review Dates |
+| Scope | Phạm vi sản phẩm của một lệnh; ITA cho xem trên cổng AD/CVD search portal |
+| Suspension agreement | Thỏa thuận đình chỉ; ITA liệt kê cùng với điều tra và lệnh trong bảng ADCVD Proceedings |
+| IDS và EDIS | Hai cơ sở dữ liệu của USITC: hệ thống dữ liệu điều tra và hệ thống tài liệu điện tử |
+| Global safeguard | Điều tra bảo vệ toàn cầu theo điều 201 của Đạo luật Thương mại 1974, được USITC nhắc cùng AD/CVD |
+
+Khi người nhập khẩu Mỹ nhắc "scope" hay "sunset review" với bạn, đây là các khái niệm họ đang nói tới. Hãy yêu cầu họ gửi số vụ việc (case number) để bạn tự tra trên các cổng ở trên thay vì chỉ nghe qua lời kể.
+
 ## Quy trình kiểm tra cho một mặt hàng
 
 1. Lấy mã HTS của hàng (xem [cách tra thuế nhập khẩu vào Mỹ theo mã HTS](tra-thue-nhap-khau-vao-my-theo-ma-hts.md)).
+
+![Trang chủ biểu thuế HTS của USITC, nơi tìm mã HTS trước khi tra AD/CVD](../images/chong-ban-pha-gia-chong-tro-cap-hang-viet-nam-tai-my/hts-home.webp)
+
+*Ảnh chụp màn hình: Trang chủ biểu thuế HTS của USITC, nơi tìm mã HTS trước khi tra AD/CVD. Nguồn: [hts.usitc.gov](https://hts.usitc.gov/), chụp ngày 23/12/2026.*
+
 2. Vào cổng AD/CVD search portal của ITA, tìm theo số HTS, chọn nước là Việt Nam.
 3. Nếu có lệnh hoặc điều tra, đọc phần **scope** để biết sản phẩm của bạn có nằm trong lệnh không.
 4. Xem lịch hạn chót và lịch rà soát năm năm để biết lệnh có thể thay đổi khi nào.
